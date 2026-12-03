@@ -1,0 +1,3834 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guest Data Extractor Pro - Tổng hợp dữ liệu khách hàng vào Excel</title>
+
+  <!-- Favicon La Regina Cruises hiển thị trên tab trình duyệt -->
+  <link rel="icon" type="image/webp" href="data:image/webp;base64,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" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        }
+      }
+    };
+
+    // Khôi phục giao diện Sáng/Tối ngay trước khi hiển thị để tránh nháy màn hình
+    (function () {
+      const savedTheme = localStorage.getItem('gemini_guest_extractor_theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+
+  <!-- ExcelJS: Đọc file mẫu & tạo file mới khi không dùng mẫu -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.4.0/exceljs.min.js"></script>
+
+  <!-- JSZip: Ghi trực tiếp vào cấu trúc XML của file Excel mẫu & đọc file PowerPoint (.pptx) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+
+  <!-- Mammoth.js: Đọc văn bản từ file Word (.docx) ngay trên trình duyệt -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
+
+  <!-- SheetJS (xlsx): Đọc dữ liệu đầu vào từ mọi file Excel (.xlsx, .xls, .csv) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    /* Ẩn nút con mắt hiện mật khẩu mặc định của trình duyệt (Edge/IE) trên ô API Key */
+    #api-key-input::-ms-reveal,
+    #api-key-input::-ms-clear {
+      display: none;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-950 text-slate-800 dark:text-slate-100 font-sans antialiased min-h-screen flex flex-col transition-colors duration-200">
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="fixed top-4 right-4 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none"></div>
+
+  <!-- Custom Confirm Modal (Không dùng alert/confirm trình duyệt) -->
+  <div id="confirm-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 dark:bg-black/70 backdrop-blur-sm p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-2xl shadow-2xl max-w-md w-full p-6 border border-slate-200 dark:border-slate-800 transform transition-all">
+      <div class="flex items-start gap-3">
+        <div class="p-2.5 rounded-xl bg-amber-100 dark:bg-amber-900/40 text-amber-600 dark:text-amber-400 shrink-0">
+          <i data-lucide="alert-triangle" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <h3 id="modal-title" class="text-base font-semibold text-slate-900 dark:text-slate-100">Xác nhận thao tác</h3>
+          <p id="modal-message" class="text-sm text-slate-600 dark:text-slate-400 mt-1">Bạn có chắc chắn muốn thực hiện thao tác này?</p>
+        </div>
+      </div>
+      <div class="flex justify-end gap-2 mt-6">
+        <button id="modal-cancel" class="px-4 py-2 text-sm font-medium text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-xl transition">Hủy bỏ</button>
+        <button id="modal-confirm" class="px-4 py-2 text-sm font-medium text-white bg-rose-600 hover:bg-rose-700 rounded-xl transition shadow-sm">Xác nhận</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="bg-white dark:bg-slate-900/95 border-b border-slate-200 dark:border-slate-800 sticky top-0 z-30 backdrop-blur-md transition-colors duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <!-- La Regina Cruises Logo -->
+        <div class="h-12 px-2.5 rounded-xl bg-slate-900 dark:bg-slate-800/95 border border-amber-500/30 dark:border-amber-400/25 shadow-sm flex items-center justify-center shrink-0">
+          <img
+            src="data:image/webp;base64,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"
+            alt="La Regina Cruises Logo"
+            width="103"
+            height="89"
+            class="h-10 w-auto object-contain"
+          />
+        </div>
+
+        <div>
+          <h1 class="text-lg font-bold text-slate-900 dark:text-white leading-tight">Guest Data Extractor Pro</h1>
+          <p class="text-xs text-slate-500 dark:text-slate-400">Tổng hợp dữ liệu khách đa nguồn (PDF, Ảnh, Âm thanh, Word, Excel, PowerPoint, Outlook .msg, File nén ZIP/7z/RAR) vào Excel chuẩn định dạng</p>
+        </div>
+      </div>
+
+      <!-- Theme Toggle -->
+      <div class="flex items-center gap-2 shrink-0">
+        <button
+          id="theme-toggle-btn"
+          type="button"
+          title="Chuyển giao diện Sáng / Tối"
+          class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-600 dark:text-amber-400 border border-slate-200 dark:border-slate-700 transition shrink-0"
+        >
+          <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+          <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-6 space-y-6 flex-1">
+
+    <!-- Top Grid: Step 1 (Excel Template) & Step 2 (Multi-source Data) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+      <!-- STEP 1: EXCEL TEMPLATE UPLOAD & MAPPING -->
+      <section class="lg:col-span-5 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 flex flex-col transition-colors duration-200">
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-7 h-7 rounded-lg bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-400 font-bold text-xs flex items-center justify-center">1</span>
+            <div>
+              <h2 class="text-sm font-bold text-slate-900 dark:text-white">File Excel mẫu (.xlsx)</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Giữ nguyên 100% font, màu sắc, đường viền gốc</p>
+            </div>
+          </div>
+          <button id="clear-template-btn" class="hidden text-xs text-rose-600 dark:text-rose-400 hover:text-rose-700 dark:hover:text-rose-300 font-medium px-2 py-1 rounded-lg hover:bg-rose-50 dark:hover:bg-rose-950/50 transition">
+            Gỡ mẫu
+          </button>
+        </div>
+
+        <!-- Excel Dropzone -->
+        <label
+          id="excel-dropzone"
+          for="excel-input"
+          class="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 dark:border-slate-700 hover:border-emerald-500 dark:hover:border-emerald-400 hover:bg-emerald-50/40 dark:hover:bg-emerald-950/20 rounded-2xl p-6 cursor-pointer transition text-center group"
+        >
+          <div class="w-11 h-11 rounded-xl bg-emerald-50 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 group-hover:scale-105 transition flex items-center justify-center mb-2.5">
+            <i data-lucide="upload-cloud" class="w-6 h-6"></i>
+          </div>
+          <p class="text-sm font-semibold text-slate-700 dark:text-slate-200">Kéo thả hoặc chọn file Excel mẫu</p>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Hỗ trợ định dạng <span class="font-medium text-slate-700 dark:text-slate-200">.xlsx</span></p>
+          <input id="excel-input" type="file" accept=".xlsx" class="hidden" />
+        </label>
+
+        <!-- Loaded Excel Info -->
+        <div id="excel-info-card" class="hidden mt-4 p-3.5 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800/70 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <i data-lucide="file-check-2" class="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+              <span id="excel-filename" class="text-sm font-semibold text-emerald-900 dark:text-emerald-200 truncate">GuestList.xlsx</span>
+            </div>
+            <span id="excel-stats-badge" class="text-xs font-medium bg-emerald-100 dark:bg-emerald-900/60 text-emerald-800 dark:text-emerald-300 px-2.5 py-0.5 rounded-full shrink-0">0 cột</span>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2 text-xs">
+            <div>
+              <label class="block text-emerald-800 dark:text-emerald-300 font-medium mb-1">Sheet dữ liệu:</label>
+              <select id="sheet-select" class="w-full bg-white dark:bg-slate-800 border border-emerald-200 dark:border-emerald-800 rounded-lg px-2 py-1.5 text-slate-700 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-500"></select>
+            </div>
+            <div>
+              <label class="block text-emerald-800 dark:text-emerald-300 font-medium mb-1">Dòng bắt đầu ghi:</label>
+              <input id="start-row-input" type="number" min="2" value="2" class="w-full bg-white dark:bg-slate-800 border border-emerald-200 dark:border-emerald-800 rounded-lg px-2 py-1.5 text-slate-700 dark:text-slate-100 focus:outline-none focus:ring-2 focus:ring-emerald-500" />
+            </div>
+          </div>
+
+          <label class="flex items-center gap-2 pt-1 text-xs text-emerald-900 dark:text-emerald-200 cursor-pointer select-none">
+            <input id="clear-trailing-rows-cb" type="checkbox" checked class="rounded border-emerald-300 dark:border-emerald-700 text-emerald-600 focus:ring-emerald-500" />
+            <span>Xóa dữ liệu cũ dư thừa phía dưới (giữ nguyên khung viền)</span>
+          </label>
+        </div>
+
+        <!-- Country Database (posdb_country.xlsx) -->
+        <div class="mt-4 p-3.5 rounded-xl bg-indigo-50/60 dark:bg-indigo-950/30 border border-indigo-200/80 dark:border-indigo-800/60 space-y-2">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2 min-w-0">
+              <i data-lucide="globe-2" class="w-4 h-4 text-indigo-600 dark:text-indigo-400 shrink-0"></i>
+              <span class="text-xs font-bold text-indigo-950 dark:text-indigo-200 truncate">Database Quốc tịch (posdb_country.xlsx)</span>
+            </div>
+            <button id="clear-country-db-btn" type="button" class="hidden text-[11px] text-rose-600 dark:text-rose-400 hover:text-rose-700 dark:hover:text-rose-300 font-medium px-1.5 py-0.5 rounded hover:bg-rose-50 dark:hover:bg-rose-950/50 transition">
+              Xóa DB
+            </button>
+          </div>
+          <p id="country-db-status" class="text-[11px] text-slate-600 dark:text-slate-400">
+            Chưa nạp file Database (đang dùng chuẩn mẫu mặc định).
+          </p>
+          <div class="flex flex-wrap items-center gap-2 pt-0.5">
+            <label for="country-db-input" class="cursor-pointer inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-medium bg-white dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-slate-700 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-700/70 rounded-lg transition shadow-xs">
+              <i data-lucide="database" class="w-3.5 h-3.5"></i>
+              <span>Nạp posdb_country.xlsx</span>
+              <input id="country-db-input" type="file" accept=".xlsx,.xls,.csv" class="hidden" />
+            </label>
+            <button id="reapply-country-db-btn" type="button" class="hidden inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium bg-indigo-600 hover:bg-indigo-700 dark:bg-indigo-500 dark:hover:bg-indigo-400 text-white rounded-lg transition shadow-xs">
+              <i data-lucide="refresh-cw" class="w-3 h-3"></i>
+              <span>Chuẩn hóa lại bảng</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Target Fields Mapping (7 trường chuẩn mặc định) -->
+        <div class="mt-5 flex-1 flex flex-col">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold text-slate-700 dark:text-slate-300 uppercase tracking-wider">Các trường trích xuất & khớp cột</span>
+            <span class="text-[11px] text-slate-400 dark:text-slate-500">Không tự thêm cột mới</span>
+          </div>
+
+          <div id="mapping-list" class="space-y-2 text-xs flex-1">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 2: MULTI-SOURCE DATA INPUT -->
+      <section class="lg:col-span-7 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm p-5 flex flex-col transition-colors duration-200">
+        <div class="flex items-center justify-between mb-4">
+          <div class="flex items-center gap-2.5">
+            <span class="w-7 h-7 rounded-lg bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-400 font-bold text-xs flex items-center justify-center">2</span>
+            <div>
+              <h2 class="text-sm font-bold text-slate-900 dark:text-white">Nguồn dữ liệu khách hàng (Tổng hợp đa nguồn)</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Kéo thả nhiều file cùng lúc hoặc dán trực tiếp văn bản / ảnh chụp màn hình</p>
+            </div>
+          </div>
+          <button id="clear-sources-btn" class="hidden text-xs text-slate-500 dark:text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 font-medium px-2 py-1 rounded-lg hover:bg-rose-50 dark:hover:bg-rose-950/50 transition">
+            Xóa tất cả nguồn
+          </button>
+        </div>
+
+        <!-- Multi-file Dropzone -->
+        <label
+          id="source-dropzone"
+          for="source-files-input"
+          class="flex flex-col items-center justify-center border-2 border-dashed border-slate-300 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-400 hover:bg-indigo-50/40 dark:hover:bg-indigo-950/20 rounded-2xl p-5 cursor-pointer transition text-center group"
+        >
+          <div class="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-900/40 text-indigo-600 dark:text-indigo-400 group-hover:scale-105 transition flex items-center justify-center mb-2">
+            <i data-lucide="files" class="w-5 h-5"></i>
+          </div>
+          <p class="text-sm font-semibold text-slate-700 dark:text-slate-200">Kéo thả nhiều file: PDF, Ảnh, Âm thanh, Word, Excel, PowerPoint, Outlook Email, File nén</p>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Hỗ trợ <span class="font-medium">.pdf, .jpg, .png, .mp3, .wav, .m4a, .docx, .xlsx, .pptx, .msg, .zip, .7z, .rar</span> hoặc <kbd class="px-1.5 py-0.5 bg-slate-100 dark:bg-slate-800 border border-slate-300 dark:border-slate-600 rounded text-[11px] font-semibold text-slate-700 dark:text-slate-200">Ctrl + V</kbd> dán ảnh</p>
+          <input id="source-files-input" type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.mp3,.wav,.m4a,.ogg,.webm,.aac,.flac,.docx,.xlsx,.xls,.csv,.pptx,.msg,.txt,.zip,.7z,.rar,.tar,.gz,.tgz,.bz2,.xz" class="hidden" />
+        </label>
+
+        <!-- Attached Files & Pasted Screenshots Queue -->
+        <div id="source-queue-wrapper" class="hidden mt-3">
+          <div class="flex items-center justify-between mb-1.5">
+            <span class="text-xs font-semibold text-slate-600 dark:text-slate-300">Tệp & ảnh đã đưa vào hàng đợi (<span id="source-count">0</span>)</span>
+          </div>
+          <div id="source-queue-list" class="flex flex-wrap gap-2 max-h-36 overflow-y-auto p-2 bg-slate-50 dark:bg-slate-800/70 rounded-xl border border-slate-200 dark:border-slate-700">
+            <!-- Queue chips rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Quick Paste Area for Email / Messages / Screenshots -->
+        <div class="mt-4 flex-1 flex flex-col">
+          <div class="flex items-center justify-between mb-1.5">
+            <label for="paste-text-input" class="text-xs font-semibold text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
+              <i data-lucide="clipboard-paste" class="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400"></i>
+              Dán nhanh nội dung Email / Tin nhắn / Danh sách text (hoặc Ctrl+V ảnh vào đây)
+            </label>
+            <button id="clear-text-btn" type="button" class="text-[11px] text-slate-400 hover:text-slate-600 dark:hover:text-slate-200">Xóa chữ</button>
+          </div>
+          <textarea
+            id="paste-text-input"
+            rows="4"
+            placeholder="Dán nội dung email booking, tin nhắn Zalo/WhatsApp chứa thông tin hộ chiếu khách hàng vào đây...&#10;Mẹo: Bạn có thể chụp màn hình rồi nhấn Ctrl + V trực tiếp vào ô này để đính kèm ảnh!"
+            class="w-full flex-1 p-3 text-xs sm:text-sm bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white dark:focus:bg-slate-800 transition resize-y"
+          ></textarea>
+        </div>
+
+        <!-- Action Bar & AI Mode Selector -->
+        <div class="mt-4 pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-col gap-3">
+          <div class="flex flex-wrap items-center justify-between gap-2.5">
+            <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+              <i data-lucide="sparkles" class="w-4 h-4 text-indigo-500 dark:text-indigo-400 shrink-0"></i>
+              <span>Chuẩn hóa: <strong class="text-slate-700 dark:text-slate-200">dd/MM/yyyy</strong>, Tên <strong class="text-slate-700 dark:text-slate-200">IN HOA</strong>, Quốc gia chuẩn · <span class="text-emerald-600 dark:text-emerald-400 font-medium">Interactions API (Không lưu server)</span></span>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <label for="ai-mode-select" class="text-[11px] font-semibold text-slate-600 dark:text-slate-300 whitespace-nowrap">Chế độ AI:</label>
+              <select id="ai-mode-select" class="bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg px-2.5 py-1.5 text-xs font-medium text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500">
+                <option value="fast" selected>Nhanh (Gemini 3.5 Flash-Lite)</option>
+                <option value="balanced">Chuẩn xác (Gemini 4 Hydrogen)</option>
+                <option value="deep">Chuyên sâu / Ảnh mờ (Hydrogen · High)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-end">
+            <button
+              id="extract-btn"
+              type="button"
+              class="w-full sm:w-auto px-5 py-2.5 bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 text-white text-sm font-semibold rounded-xl shadow-md shadow-indigo-200 dark:shadow-indigo-950/60 hover:shadow-lg transition flex items-center justify-center gap-2 disabled:opacity-60 disabled:cursor-not-allowed"
+            >
+              <i data-lucide="wand-2" class="w-4 h-4"></i>
+              <span id="extract-btn-text">Phân tích & Tổng hợp bằng AI</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Progress Indicator -->
+        <div id="progress-box" class="hidden mt-3 p-3 rounded-xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-100 dark:border-indigo-800/60 flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <svg class="animate-spin h-4 w-4 text-indigo-600 dark:text-indigo-400 shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+              <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+              <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+            <span id="progress-status" class="text-xs font-medium text-indigo-800 dark:text-indigo-300 truncate">Đang gửi dữ liệu tới Gemini AI để trích xuất...</span>
+          </div>
+          <button id="cancel-extract-btn" type="button" class="px-2.5 py-1 text-xs font-semibold text-rose-600 dark:text-rose-400 bg-white dark:bg-slate-900 hover:bg-rose-50 dark:hover:bg-rose-950/50 border border-rose-200 dark:border-rose-800/60 rounded-lg transition shrink-0">
+            Dừng
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- STEP 3: INTERACTIVE REVIEW TABLE & EXPORT -->
+    <section class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden transition-colors duration-200">
+      <div class="p-5 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-2.5">
+          <span class="w-7 h-7 rounded-lg bg-blue-100 dark:bg-blue-900/50 text-blue-700 dark:text-blue-400 font-bold text-xs flex items-center justify-center">3</span>
+          <div>
+            <h2 class="text-sm font-bold text-slate-900 dark:text-white">
+              Kiểm tra, chỉnh sửa & Xuất file Excel
+              <span id="guest-count-badge" class="ml-1.5 inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-indigo-100 dark:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300">0 khách</span>
+              <span id="duplicate-count-badge" class="hidden ml-1 inline-flex items-center px-2 py-0.5 rounded-full text-xs font-semibold bg-amber-100 dark:bg-amber-900/50 text-amber-700 dark:text-amber-300">0 trùng</span>
+            </h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400">Nhấp trực tiếp vào bất kỳ ô nào bên dưới để chỉnh sửa trước khi xuất file</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2">
+          <!-- Search filter -->
+          <div class="relative">
+            <i data-lucide="search" class="w-3.5 h-3.5 text-slate-400 absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input
+              id="table-search-input"
+              type="text"
+              placeholder="Tìm tên, hộ chiếu, quốc tịch..."
+              class="w-44 sm:w-52 pl-8 pr-2.5 py-1.5 text-xs bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-slate-700 dark:text-slate-200 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500 transition"
+            />
+          </div>
+
+          <button
+            id="ai-audit-btn"
+            type="button"
+            title="Dùng Gemini 3.5 Flash-Lite (dự phòng Gemini 4 Hydrogen) rà soát lỗi hộ chiếu, ngày hết hạn, giới tính, tên & National theo Database"
+            class="px-3 py-2 text-xs font-semibold text-violet-700 dark:text-violet-300 bg-violet-50 dark:bg-violet-950/40 hover:bg-violet-100 dark:hover:bg-violet-900/50 border border-violet-200 dark:border-violet-800/60 rounded-xl transition flex items-center gap-1.5 disabled:opacity-50 disabled:cursor-not-allowed"
+          >
+            <i data-lucide="shield-alert" class="w-3.5 h-3.5"></i>
+            Rà soát lỗi AI
+          </button>
+
+          <button
+            id="ai-assistant-toggle-btn"
+            type="button"
+            title="Hỏi đáp & ra lệnh chỉnh sửa bảng theo nhiều lượt (Interactions API)"
+            class="px-3 py-2 text-xs font-semibold text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/40 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 border border-indigo-200 dark:border-indigo-800/60 rounded-xl transition flex items-center gap-1.5"
+          >
+            <i data-lucide="bot" class="w-3.5 h-3.5"></i>
+            Trợ lý AI
+          </button>
+
+          <button
+            id="dedupe-btn"
+            type="button"
+            class="hidden px-3 py-2 text-xs font-medium text-amber-700 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/40 hover:bg-amber-100 dark:hover:bg-amber-900/50 border border-amber-200 dark:border-amber-800/60 rounded-xl transition flex items-center gap-1.5"
+          >
+            <i data-lucide="copy-x" class="w-3.5 h-3.5"></i>
+            Gộp & xóa trùng
+          </button>
+
+          <button
+            id="undo-table-btn"
+            type="button"
+            class="hidden px-3 py-2 text-xs font-medium text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-xl transition flex items-center gap-1.5"
+            title="Hoàn tác thao tác bảng gần nhất"
+          >
+            <i data-lucide="undo-2" class="w-3.5 h-3.5"></i>
+            Hoàn tác
+          </button>
+
+          <button
+            id="add-row-btn"
+            type="button"
+            class="px-3 py-2 text-xs font-medium text-slate-700 dark:text-slate-200 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 rounded-xl transition flex items-center gap-1.5"
+          >
+            <i data-lucide="plus" class="w-3.5 h-3.5"></i>
+            Thêm dòng
+          </button>
+
+          <button
+            id="clear-table-btn"
+            type="button"
+            class="px-3 py-2 text-xs font-medium text-rose-600 dark:text-rose-400 bg-rose-50 dark:bg-rose-950/40 hover:bg-rose-100 dark:hover:bg-rose-900/50 rounded-xl transition flex items-center gap-1.5"
+          >
+            <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+            Xóa bảng
+          </button>
+
+          <button
+            id="export-excel-btn"
+            type="button"
+            class="px-4 py-2 text-xs sm:text-sm font-semibold text-white bg-emerald-600 hover:bg-emerald-700 dark:bg-emerald-600 dark:hover:bg-emerald-500 rounded-xl shadow-sm shadow-emerald-200 dark:shadow-emerald-950/60 transition flex items-center gap-2 disabled:opacity-50 disabled:cursor-not-allowed"
+          >
+            <i data-lucide="download" class="w-4 h-4"></i>
+            Xuất file Excel (.xlsx)
+          </button>
+        </div>
+      </div>
+
+      <!-- AI Audit & Stateful Multi-turn Assistant Panel (Interactions API) -->
+      <div id="ai-panel" class="hidden border-b border-slate-200 dark:border-slate-800 bg-gradient-to-br from-indigo-50/60 via-white to-violet-50/60 dark:from-slate-900 dark:via-slate-900 dark:to-indigo-950/30 p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="p-1.5 rounded-lg bg-indigo-100 dark:bg-indigo-900/60 text-indigo-700 dark:text-indigo-300">
+              <i data-lucide="sparkles" class="w-4 h-4"></i>
+            </span>
+            <div>
+              <h3 id="ai-panel-title" class="text-xs sm:text-sm font-bold text-slate-900 dark:text-white">Trợ lý AI & Rà soát dữ liệu (Gemini 3.5 Flash-Lite · Interactions API)</h3>
+              <p id="ai-panel-subtitle" class="text-[11px] text-slate-500 dark:text-slate-400">Hỏi đáp thống kê, lọc khách hoặc ra lệnh chỉnh sửa hàng loạt theo ngữ cảnh nhiều lượt.</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2">
+            <span id="ai-session-badge" class="hidden text-[11px] font-medium px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/50 text-emerald-700 dark:text-emerald-300">Đang giữ ngữ cảnh đa lượt</span>
+            <button id="ai-clear-highlight-btn" type="button" class="hidden text-[11px] font-medium px-2.5 py-1 rounded-lg bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300 hover:bg-amber-200 transition">Bỏ đánh dấu lọc</button>
+            <button id="ai-reset-chat-btn" type="button" class="hidden text-[11px] font-medium px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 transition">Phiên mới</button>
+            <button id="ai-panel-close-btn" type="button" class="p-1 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition" title="Đóng bảng AI">
+              <i data-lucide="x" class="w-4 h-4"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Audit Results Area -->
+        <div id="ai-audit-results" class="hidden space-y-2"></div>
+
+        <!-- Multi-turn Assistant Chat Area -->
+        <div id="ai-chat-section" class="space-y-2.5">
+          <div id="ai-chat-history" class="hidden max-h-60 overflow-y-auto space-y-2 p-2.5 rounded-xl bg-white/80 dark:bg-slate-950/60 border border-slate-200/80 dark:border-slate-800 text-xs"></div>
+
+          <div class="flex flex-wrap gap-1.5">
+            <button type="button" data-ai-prompt="Thống kê nhanh số lượng khách theo quốc tịch, giới tính và chỉ ra thông tin còn thiếu." class="ai-quick-chip px-2.5 py-1 text-[11px] font-medium rounded-lg bg-white dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition">Thống kê đoàn</button>
+            <button type="button" data-ai-prompt="Đánh dấu các khách có hộ chiếu hết hạn hoặc còn hạn dưới 6 tháng tính từ hôm nay." class="ai-quick-chip px-2.5 py-1 text-[11px] font-medium rounded-lg bg-white dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition">Tìm hộ chiếu sắp hết hạn</button>
+            <button type="button" data-ai-prompt="Xóa các danh xưng thừa (MR, MRS, MS, MISS, DR, CHD, INF) khỏi cột fullName cho toàn bộ bảng." class="ai-quick-chip px-2.5 py-1 text-[11px] font-medium rounded-lg bg-white dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition">Xóa MR/MS khỏi tên</button>
+            <button type="button" data-ai-prompt="Bỏ dấu tiếng Việt ở cột fullName và chuyển toàn bộ sang IN HOA chuẩn không dấu." class="ai-quick-chip px-2.5 py-1 text-[11px] font-medium rounded-lg bg-white dark:bg-slate-800 hover:bg-indigo-50 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 transition">Tên IN HOA không dấu</button>
+          </div>
+
+          <div class="flex gap-2">
+            <input
+              id="ai-chat-input"
+              type="text"
+              placeholder="Ví dụ: 'Tìm khách thiếu số hộ chiếu' hoặc 'Đổi cột Gender dòng 2 thành Male'..."
+              class="flex-1 px-3 py-2 text-xs sm:text-sm bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-slate-800 dark:text-slate-100 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+            />
+            <button
+              id="ai-chat-send-btn"
+              type="button"
+              class="px-4 py-2 text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-700 rounded-xl transition flex items-center gap-1.5 disabled:opacity-50 shrink-0"
+            >
+              <i data-lucide="send" class="w-3.5 h-3.5"></i>
+              <span>Gửi</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Responsive Table Container -->
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse min-w-[900px]">
+          <thead>
+            <tr class="bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 text-[11px] font-bold text-slate-600 dark:text-slate-300 uppercase tracking-wider">
+              <th class="py-3 px-3 w-12 text-center">STT</th>
+              <th class="py-3 px-3 min-w-[200px]">Full Name</th>
+              <th class="py-3 px-3 w-28">Gender</th>
+              <th class="py-3 px-3 w-32">DOB (dd/MM/yyyy)</th>
+              <th class="py-3 px-3 w-36">ID / Passport</th>
+              <th class="py-3 px-3 w-32">Date issue</th>
+              <th class="py-3 px-3 w-32">Visa valid</th>
+              <th class="py-3 px-3 w-36">National</th>
+              <th class="py-3 px-3 w-32">Nguồn (chỉ xem)</th>
+              <th class="py-3 px-2 w-12 text-center">Xóa</th>
+            </tr>
+          </thead>
+          <tbody id="guests-table-body" class="divide-y divide-slate-100 dark:divide-slate-800 text-xs sm:text-sm">
+            <!-- Empty state rendered by JS -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Footer Hint -->
+      <div class="px-5 py-3 bg-slate-50 dark:bg-slate-800/60 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+        <span>Cột <strong class="text-slate-700 dark:text-slate-200">"Nguồn (chỉ xem)"</strong> chỉ hiển thị để bạn đối chiếu và sẽ <strong class="text-slate-700 dark:text-slate-200">không</strong> được xuất vào file Excel.</span>
+        <span id="export-mode-hint" class="font-medium text-slate-600 dark:text-slate-300">Chưa có file mẫu: sẽ tự tạo file Excel mới khi xuất.</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer: Cấu hình Gemini API Key -->
+  <footer class="bg-white dark:bg-slate-900/95 border-t border-slate-200 dark:border-slate-800 mt-auto transition-colors duration-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+      <div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
+        <i data-lucide="shield-check" class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0"></i>
+        <span>Cấu hình <strong class="text-slate-700 dark:text-slate-200">Gemini API Key</strong> (chỉ lưu cục bộ trên trình duyệt của bạn)</span>
+      </div>
+
+      <div class="flex items-center gap-2 w-full sm:w-auto">
+        <div class="relative flex-1 sm:w-72 md:w-80">
+          <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
+            <i data-lucide="key-round" class="w-4 h-4"></i>
+          </div>
+          <input
+            id="api-key-input"
+            type="password"
+            autocomplete="off"
+            placeholder="Gemini API Key (tự lưu trên máy)..."
+            class="w-full pl-9 pr-9 py-2 text-xs sm:text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:bg-white dark:focus:bg-slate-800 transition"
+          />
+          <button
+            id="toggle-key-visibility-btn"
+            type="button"
+            title="Hiện / ẩn API Key"
+            class="absolute inset-y-0 right-0 pr-2.5 flex items-center text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 transition"
+          >
+            <i data-lucide="eye" class="w-4 h-4"></i>
+          </button>
+        </div>
+        <button
+          id="save-key-btn"
+          type="button"
+          class="px-3.5 py-2 text-xs sm:text-sm font-medium bg-slate-800 hover:bg-slate-900 dark:bg-indigo-600 dark:hover:bg-indigo-500 text-white rounded-xl transition shrink-0 shadow-sm"
+        >
+          Lưu Key
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    /**
+     * =========================================================================
+     * GUEST DATA EXTRACTOR PRO - CORE APPLICATION LOGIC
+     * =========================================================================
+     */
+
+    // 7 trường dữ liệu chuẩn mặc định theo yêu cầu người dùng
+    const STANDARD_FIELDS = [
+      { key: 'fullName',  label: 'Full Name',      keywords: ['full name', 'fullname', 'name', 'họ tên', 'họ và tên', 'guest name', 'passenger'], enabled: true },
+      { key: 'gender',    label: 'Gender',         keywords: ['gender', 'sex', 'giới tính'], enabled: true },
+      { key: 'dob',       label: 'DOB',            keywords: ['dob', 'date of birth', 'birthday', 'ngày sinh', 'birth'], enabled: true },
+      { key: 'passport',  label: 'ID / Passport',  keywords: ['id / passport', 'passport', 'id', 'cccd', 'cmnd', 'hộ chiếu'], enabled: true },
+      { key: 'dateIssue', label: 'Date issue',     keywords: ['date issue', 'date of issue', 'issue date', 'ngày cấp', 'issue'], enabled: false },
+      { key: 'visaValid', label: 'Visa valid',     keywords: ['visa valid', 'valid until', 'expiry', 'date of expiry', 'hạn visa', 'hết hạn', 'valid'], enabled: false },
+      { key: 'national',  label: 'National',       keywords: ['national', 'nationality', 'quốc tịch', 'country'], enabled: true },
+    ];
+
+    const COUNTRY_DB_STORAGE_KEY = 'gemini_guest_extractor_country_db_v1';
+
+    // Cầu nối đồng nghĩa (ISO-2, ISO-3, tên tiếng Anh, quốc tịch) giúp khớp chính xác vào posdb_country.xlsx
+    const COUNTRY_ALIAS_GROUPS = [
+      ['PH', 'PHL', 'PHILIPPINE', 'PHILIPPINES', 'FILIPINO', 'FILIPINA', 'REPUBLIC OF THE PHILIPPINES'],
+      ['VN', 'VNM', 'VIETNAM', 'VIET NAM', 'VIETNAMESE'],
+      ['JP', 'JPN', 'JAPAN', 'JAPANESE'],
+      ['BH', 'BHR', 'BAHRAIN', 'BAHRAINI', 'KINGDOM OF BAHRAIN'],
+      ['KR', 'KOR', 'KS', 'KRS', 'ROK', 'KOREA', 'SOUTH KOREA', 'KOREA S', 'KOREA SOUTH', 'S KOREA', 'KOREAN', 'REPUBLIC OF KOREA'],
+      ['KP', 'PRK', 'KN', 'DPRK', 'NORTH KOREA', 'KOREA N', 'KOREA NORTH', 'N KOREA'],
+      ['CN', 'CHN', 'CHINA', 'CHINESE', 'PRC'],
+      ['TW', 'TWN', 'TAIWAN', 'TAIWANESE'],
+      ['HK', 'HKG', 'HONG KONG', 'HONGKONG'],
+      ['SG', 'SGP', 'SINGAPORE', 'SINGAPOREAN'],
+      ['MY', 'MYS', 'MALAYSIA', 'MALAYSIAN'],
+      ['TH', 'THA', 'THAILAND', 'THAI'],
+      ['ID', 'IDN', 'INDONESIA', 'INDONESIAN'],
+      ['LA', 'LAO', 'LAOS', 'LAOTIAN'],
+      ['KH', 'KHM', 'CAMBODIA', 'CAMBODIAN'],
+      ['MM', 'MMR', 'MYANMAR', 'BURMA', 'BURMESE'],
+      ['BN', 'BRN', 'BRUNEI', 'BRUNEIAN'],
+      ['IN', 'IND', 'INDIA', 'INDIAN'],
+      ['AU', 'AUS', 'AUSTRALIA', 'AUSTRALIAN'],
+      ['NZ', 'NZL', 'NEW ZEALAND', 'NEWZEALAND', 'NEW ZEALANDER'],
+      ['US', 'USA', 'U S A', 'UNITED STATES', 'UNITED STATES OF AMERICA', 'AMERICA', 'AMERICAN'],
+      ['GB', 'GBR', 'UK', 'U K', 'UNITED KINGDOM', 'BRITAIN', 'GREAT BRITAIN', 'BRITISH', 'ENGLAND', 'ENGLISH'],
+      ['CA', 'CAN', 'CANADA', 'CANADIAN'],
+      ['FR', 'FRA', 'FRANCE', 'FRENCH'],
+      ['DE', 'DEU', 'GERMANY', 'GERMAN'],
+      ['IT', 'ITA', 'ITALY', 'ITALIAN'],
+      ['ES', 'ESP', 'SPAIN', 'SPANISH'],
+      ['PT', 'PRT', 'PORTUGAL', 'PORTUGUESE'],
+      ['NL', 'NLD', 'NETHERLAND', 'NETHERLANDS', 'THE NETHERLAND', 'THE NETHERLANDS', 'HOLLAND', 'DUTCH'],
+      ['BE', 'BEL', 'BELGIUM', 'BELGIAN'],
+      ['CH', 'CHE', 'SWITZERLAND', 'SWISS'],
+      ['AT', 'AUT', 'AUSTRIA', 'AUSTRIAN'],
+      ['SE', 'SWE', 'SWEDEN', 'SWEDISH'],
+      ['NO', 'NOR', 'NORWAY', 'NORWEGIAN'],
+      ['DK', 'DNK', 'DENMARK', 'DANISH'],
+      ['FI', 'FIN', 'FINLAND', 'FINNISH'],
+      ['IE', 'IRL', 'IRELAND', 'IRISH'],
+      ['PL', 'POL', 'POLAND', 'POLISH'],
+      ['CZ', 'CZE', 'CZECH', 'CZECHIA', 'CZECH REP', 'CZECH REPUBLIC'],
+      ['RU', 'RUS', 'RUSSIA', 'RUSSIAN', 'RUSSIAN FED', 'RUSSIAN FEDERATION'],
+      ['UA', 'UKR', 'UKRAINE', 'UKRAINIAN'],
+      ['TR', 'TUR', 'TURKEY', 'TURKIYE', 'TURKISH'],
+      ['IL', 'ISR', 'ISRAEL', 'ISRAELI'],
+      ['AE', 'ARE', 'UAE', 'U A E', 'UNITED ARAB EMIRATES', 'EMIRATI'],
+      ['SA', 'SAU', 'SAUDI ARABIA', 'SAUDI'],
+      ['QA', 'QAT', 'QATAR', 'QATARI'],
+      ['KW', 'KWT', 'KUWAIT', 'KUWAITI'],
+      ['OM', 'OMN', 'OMAN', 'OMANI'],
+      ['BR', 'BRA', 'BRAZIL', 'BRAZILIAN'],
+      ['MX', 'MEX', 'MEXICO', 'MEXICAN'],
+      ['AR', 'ARG', 'ARGENTINA', 'ARGENTINIAN'],
+      ['ZA', 'ZAF', 'SOUTH AFRICA', 'SOUTHAFRICA', 'SOUTH AFRICAN'],
+      ['EG', 'EGY', 'EGYPT', 'EGYPTIAN'],
+    ];
+
+    // Trạng thái ứng dụng tập trung
+    const state = {
+      apiKey: localStorage.getItem('gemini_guest_extractor_key') || '',
+      aiMode: localStorage.getItem('gemini_guest_extractor_mode') || 'fast',
+      // Country Database (posdb_country.xlsx)
+      countryDb: [],       // [{ code, national }]
+      countryDbIndex: null,
+      countryDbName: '',
+      // Excel template state
+      templateFile: null,
+      templateArrayBuffer: null,
+      templateWorkbook: null,
+      selectedSheetName: '',
+      headerRowIndex: 1,
+      startRowIndex: 2,
+      templateColumns: [], // [{ colNumber, header }]
+      sttColNumber: null,
+      fieldMapping: {},    // { fieldKey: colNumber | '' }
+      // Multi-source input queue
+      sourceItems: [],     // [{ id, type, name, mimeType, base64?, text?, previewUrl? }]
+      // Extracted guest records
+      guests: [],          // [{ fullName, gender, dob, passport, dateIssue, visaValid, national, source }]
+      historyStack: [],    // Undo snapshots
+      tableSearchQuery: '',
+      highlightedRows: new Set(),
+      isExtracting: false,
+      extractionAbortController: null,
+      // AI Audit & Stateful Multi-turn Assistant (Interactions API)
+      isAssistantBusy: false,
+      assistantInteractionId: null,
+      assistantHistory: [], // [{ role: 'user' | 'assistant', text, patches?, highlightRows? }]
+      auditIssues: [],      // [{ rowIndex, field, currentValue, suggestedValue, reason, severity }]
+    };
+
+    // DOM Elements
+    const el = {
+      apiKeyInput: document.getElementById('api-key-input'),
+      toggleKeyVisibilityBtn: document.getElementById('toggle-key-visibility-btn'),
+      saveKeyBtn: document.getElementById('save-key-btn'),
+      themeToggleBtn: document.getElementById('theme-toggle-btn'),
+      excelDropzone: document.getElementById('excel-dropzone'),
+      excelInput: document.getElementById('excel-input'),
+      excelInfoCard: document.getElementById('excel-info-card'),
+      excelFilename: document.getElementById('excel-filename'),
+      excelStatsBadge: document.getElementById('excel-stats-badge'),
+      sheetSelect: document.getElementById('sheet-select'),
+      startRowInput: document.getElementById('start-row-input'),
+      clearTrailingRowsCb: document.getElementById('clear-trailing-rows-cb'),
+      clearTemplateBtn: document.getElementById('clear-template-btn'),
+      countryDbInput: document.getElementById('country-db-input'),
+      countryDbStatus: document.getElementById('country-db-status'),
+      clearCountryDbBtn: document.getElementById('clear-country-db-btn'),
+      reapplyCountryDbBtn: document.getElementById('reapply-country-db-btn'),
+      mappingList: document.getElementById('mapping-list'),
+      sourceDropzone: document.getElementById('source-dropzone'),
+      sourceFilesInput: document.getElementById('source-files-input'),
+      sourceQueueWrapper: document.getElementById('source-queue-wrapper'),
+      sourceQueueList: document.getElementById('source-queue-list'),
+      sourceCount: document.getElementById('source-count'),
+      clearSourcesBtn: document.getElementById('clear-sources-btn'),
+      pasteTextInput: document.getElementById('paste-text-input'),
+      clearTextBtn: document.getElementById('clear-text-btn'),
+      aiModeSelect: document.getElementById('ai-mode-select'),
+      extractBtn: document.getElementById('extract-btn'),
+      extractBtnText: document.getElementById('extract-btn-text'),
+      progressBox: document.getElementById('progress-box'),
+      progressStatus: document.getElementById('progress-status'),
+      cancelExtractBtn: document.getElementById('cancel-extract-btn'),
+      guestCountBadge: document.getElementById('guest-count-badge'),
+      duplicateCountBadge: document.getElementById('duplicate-count-badge'),
+      tableSearchInput: document.getElementById('table-search-input'),
+      aiAuditBtn: document.getElementById('ai-audit-btn'),
+      aiAssistantToggleBtn: document.getElementById('ai-assistant-toggle-btn'),
+      aiPanel: document.getElementById('ai-panel'),
+      aiPanelCloseBtn: document.getElementById('ai-panel-close-btn'),
+      aiSessionBadge: document.getElementById('ai-session-badge'),
+      aiClearHighlightBtn: document.getElementById('ai-clear-highlight-btn'),
+      aiResetChatBtn: document.getElementById('ai-reset-chat-btn'),
+      aiAuditResults: document.getElementById('ai-audit-results'),
+      aiChatHistory: document.getElementById('ai-chat-history'),
+      aiChatInput: document.getElementById('ai-chat-input'),
+      aiChatSendBtn: document.getElementById('ai-chat-send-btn'),
+      dedupeBtn: document.getElementById('dedupe-btn'),
+      undoTableBtn: document.getElementById('undo-table-btn'),
+      guestsTableBody: document.getElementById('guests-table-body'),
+      addRowBtn: document.getElementById('add-row-btn'),
+      clearTableBtn: document.getElementById('clear-table-btn'),
+      exportExcelBtn: document.getElementById('export-excel-btn'),
+      exportModeHint: document.getElementById('export-mode-hint'),
+      toastContainer: document.getElementById('toast-container'),
+      confirmModal: document.getElementById('confirm-modal'),
+      modalTitle: document.getElementById('modal-title'),
+      modalMessage: document.getElementById('modal-message'),
+      modalCancel: document.getElementById('modal-cancel'),
+      modalConfirm: document.getElementById('modal-confirm'),
+    };
+
+    // =========================================================================
+    // INITIALIZATION & EVENT BINDINGS
+    // =========================================================================
+    function init() {
+      // Khôi phục API Key & Chế độ AI đã lưu trên trình duyệt
+      if (state.apiKey) {
+        el.apiKeyInput.value = state.apiKey;
+      }
+      if (el.aiModeSelect && ['fast', 'balanced', 'deep'].includes(state.aiMode)) {
+        el.aiModeSelect.value = state.aiMode;
+      }
+      el.aiModeSelect.addEventListener('change', () => {
+        state.aiMode = el.aiModeSelect.value;
+        localStorage.setItem('gemini_guest_extractor_mode', state.aiMode);
+      });
+
+      // Hiện / ẩn API Key
+      el.toggleKeyVisibilityBtn.addEventListener('click', () => {
+        const isPw = el.apiKeyInput.type === 'password';
+        el.apiKeyInput.type = isPw ? 'text' : 'password';
+        el.toggleKeyVisibilityBtn.innerHTML = `<i data-lucide="${isPw ? 'eye-off' : 'eye'}" class="w-4 h-4"></i>`;
+        if (window.lucide) lucide.createIcons({ nodes: [el.toggleKeyVisibilityBtn] });
+      });
+
+      // Lưu API Key
+      el.saveKeyBtn.addEventListener('click', () => {
+        const key = el.apiKeyInput.value.trim();
+        state.apiKey = key;
+        if (key) {
+          localStorage.setItem('gemini_guest_extractor_key', key);
+          showToast('Đã lưu Gemini API Key an toàn trên trình duyệt của bạn.', 'success');
+        } else {
+          localStorage.removeItem('gemini_guest_extractor_key');
+          showToast('Đã xóa Gemini API Key khỏi trình duyệt.', 'info');
+        }
+      });
+
+      // Chuyển đổi giao diện Sáng / Tối (Dark Mode)
+      el.themeToggleBtn.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.toggle('dark');
+        localStorage.setItem('gemini_guest_extractor_theme', isDark ? 'dark' : 'light');
+      });
+
+      // Bước 1: File Excel mẫu (.xlsx)
+      setupDropzone(el.excelDropzone, (files) => {
+        if (files.length > 0) handleExcelTemplateUpload(files[0]);
+      });
+      el.excelInput.addEventListener('change', (e) => {
+        if (e.target.files && e.target.files.length > 0) {
+          handleExcelTemplateUpload(e.target.files[0]);
+          e.target.value = '';
+        }
+      });
+      el.sheetSelect.addEventListener('change', () => {
+        parseTemplateSheet(el.sheetSelect.value);
+      });
+      el.startRowInput.addEventListener('change', () => {
+        const val = parseInt(el.startRowInput.value, 10);
+        state.startRowIndex = (!isNaN(val) && val >= 2) ? val : 2;
+        el.startRowInput.value = state.startRowIndex;
+      });
+      el.clearTemplateBtn.addEventListener('click', clearExcelTemplate);
+
+      // Bước 1b: Database Quốc tịch (posdb_country.xlsx)
+      el.countryDbInput.addEventListener('change', (e) => {
+        if (e.target.files && e.target.files.length > 0) {
+          handleCountryDbUpload(e.target.files[0]);
+          e.target.value = '';
+        }
+      });
+      el.clearCountryDbBtn.addEventListener('click', () => {
+        state.countryDb = [];
+        state.countryDbIndex = null;
+        state.countryDbName = '';
+        localStorage.removeItem(COUNTRY_DB_STORAGE_KEY);
+        updateCountryDbUI();
+        showToast('Đã xóa Database Quốc tịch khỏi trình duyệt.', 'info');
+      });
+      el.reapplyCountryDbBtn.addEventListener('click', () => {
+        if (state.guests.length === 0) {
+          showToast('Bảng hiện chưa có dữ liệu khách để chuẩn hóa.', 'info');
+          return;
+        }
+        pushTableHistory();
+        let changed = 0;
+        state.guests.forEach(g => {
+          const updated = normalizeNational(g.national);
+          if (updated !== g.national) {
+            g.national = updated;
+            changed++;
+          }
+        });
+        renderGuestsTable();
+        showToast(
+          changed > 0
+            ? `Đã chuẩn hóa lại cột National cho ${changed} dòng theo Database.`
+            : 'Tất cả cột National trong bảng đã khớp đúng chuẩn Database.',
+          'success'
+        );
+      });
+
+      // Bước 2: Nguồn dữ liệu đa định dạng & dán ảnh Ctrl+V
+      setupDropzone(el.sourceDropzone, (files) => handleSourceFiles(files));
+      el.sourceFilesInput.addEventListener('change', (e) => {
+        if (e.target.files && e.target.files.length > 0) {
+          handleSourceFiles(e.target.files);
+          e.target.value = '';
+        }
+      });
+      el.clearSourcesBtn.addEventListener('click', () => {
+        state.sourceItems.forEach(item => {
+          if (item.previewUrl) URL.revokeObjectURL(item.previewUrl);
+        });
+        state.sourceItems = [];
+        renderSourceQueue();
+        showToast('Đã xóa toàn bộ nguồn dữ liệu trong hàng đợi.', 'info');
+      });
+      el.clearTextBtn.addEventListener('click', () => {
+        el.pasteTextInput.value = '';
+      });
+      document.addEventListener('paste', handleGlobalPaste);
+
+      // Nút chạy & dừng AI trích xuất
+      el.extractBtn.addEventListener('click', runAIExtraction);
+      el.cancelExtractBtn.addEventListener('click', () => {
+        if (state.extractionAbortController) {
+          state.extractionAbortController.abort();
+          showToast('Đang dừng quá trình trích xuất AI...', 'info');
+        }
+      });
+
+      // Bước 3: Tìm kiếm, Hoàn tác, Rà soát AI, Trợ lý AI Đa lượt & Xuất Excel
+      el.tableSearchInput.addEventListener('input', () => {
+        state.tableSearchQuery = el.tableSearchInput.value.trim().toLowerCase();
+        renderGuestsTable();
+      });
+
+      el.undoTableBtn.addEventListener('click', undoTableChange);
+      el.aiAuditBtn.addEventListener('click', runAIAudit);
+      el.aiAssistantToggleBtn.addEventListener('click', () => {
+        const isHidden = el.aiPanel.classList.contains('hidden');
+        el.aiPanel.classList.toggle('hidden', !isHidden);
+        if (isHidden) {
+          el.aiChatInput.focus();
+        }
+      });
+      el.aiPanelCloseBtn.addEventListener('click', () => {
+        el.aiPanel.classList.add('hidden');
+      });
+      el.aiClearHighlightBtn.addEventListener('click', () => {
+        state.highlightedRows.clear();
+        el.aiClearHighlightBtn.classList.add('hidden');
+        renderGuestsTable();
+      });
+      el.aiResetChatBtn.addEventListener('click', () => {
+        state.assistantInteractionId = null;
+        state.assistantHistory = [];
+        renderAssistantHistory();
+        updateAssistantSessionUI();
+        showToast('Đã bắt đầu phiên Trợ lý AI mới.', 'info');
+      });
+      el.aiChatSendBtn.addEventListener('click', () => sendAIAssistantMessage());
+      el.aiChatInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && !e.shiftKey) {
+          e.preventDefault();
+          sendAIAssistantMessage();
+        }
+      });
+      document.querySelectorAll('.ai-quick-chip').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const prompt = btn.getAttribute('data-ai-prompt') || '';
+          if (prompt) {
+            el.aiChatInput.value = prompt;
+            sendAIAssistantMessage();
+          }
+        });
+      });
+
+      el.dedupeBtn.addEventListener('click', smartDeduplicateGuests);
+
+      el.addRowBtn.addEventListener('click', () => {
+        pushTableHistory();
+        state.guests.push({
+          fullName: '',
+          gender: '',
+          dob: '',
+          passport: '',
+          dateIssue: '',
+          visaValid: '',
+          national: '',
+          source: 'Nhập tay',
+        });
+        renderGuestsTable();
+      });
+
+      el.clearTableBtn.addEventListener('click', () => {
+        if (state.guests.length === 0) return;
+        showConfirmModal(
+          'Xóa toàn bộ bảng dữ liệu?',
+          `Bạn có chắc chắn muốn xóa toàn bộ ${state.guests.length} khách hàng đang có trên bảng không?`,
+          () => {
+            pushTableHistory();
+            state.guests = [];
+            state.highlightedRows.clear();
+            state.auditIssues = [];
+            renderAuditResults();
+            renderGuestsTable();
+            showToast('Đã làm trống bảng dữ liệu (có thể bấm Hoàn tác để khôi phục).', 'info');
+          }
+        );
+      });
+
+      el.exportExcelBtn.addEventListener('click', exportToExcel);
+
+      // Khởi tạo giao diện ban đầu
+      loadCountryDbFromStorage();
+      renderMappingList();
+      renderGuestsTable();
+      updateExportModeHint();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // =========================================================================
+    // COUNTRY DATABASE (posdb_country.xlsx) & NATIONALITY NORMALIZER
+    // =========================================================================
+    function loadCountryDbFromStorage() {
+      try {
+        const raw = localStorage.getItem(COUNTRY_DB_STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.entries) && parsed.entries.length > 0) {
+            state.countryDb = parsed.entries;
+            state.countryDbName = parsed.name || 'posdb_country.xlsx';
+            buildCountryDbIndex();
+          }
+        }
+      } catch (err) {
+        console.warn('Không thể đọc Country DB từ localStorage:', err);
+      }
+      updateCountryDbUI();
+    }
+
+    function updateCountryDbUI() {
+      if (state.countryDb.length > 0) {
+        const sample = state.countryDb
+          .slice(0, 3)
+          .map(e => `${e.code || '?'}→${e.national}`)
+          .join(', ');
+        el.countryDbStatus.innerHTML = `<span class="text-indigo-700 dark:text-indigo-300 font-semibold">Đã nạp ${state.countryDb.length} quốc gia</span> từ <strong>${escapeHtml(state.countryDbName)}</strong> <span class="text-slate-400">(${escapeHtml(sample)}...)</span>`;
+        el.clearCountryDbBtn.classList.remove('hidden');
+        el.reapplyCountryDbBtn.classList.remove('hidden');
+      } else {
+        el.countryDbStatus.textContent = 'Chưa nạp file Database (đang dùng chuẩn mẫu mặc định).';
+        el.clearCountryDbBtn.classList.add('hidden');
+        el.reapplyCountryDbBtn.classList.add('hidden');
+      }
+    }
+
+    async function handleCountryDbUpload(file) {
+      try {
+        const buffer = await file.arrayBuffer();
+        const wb = XLSX.read(buffer, { type: 'array' });
+        const firstSheet = wb.Sheets[wb.SheetNames[0]];
+        const rows = XLSX.utils.sheet_to_json(firstSheet, { header: 1, defval: '' });
+
+        if (!rows || rows.length === 0) {
+          throw new Error('File Database không có dữ liệu.');
+        }
+
+        // Tự động tìm dòng tiêu đề chứa cột code & National
+        let headerIdx = -1;
+        let codeCol = 0;
+        let natCol = 1;
+
+        for (let r = 0; r < Math.min(rows.length, 10); r++) {
+          const cells = rows[r].map(c => String(c || '').trim().toLowerCase());
+          const foundCode = cells.findIndex(c => c === 'code' || c === 'country_code' || c === 'country code' || c === 'iso' || c === 'ma' || c === 'mã');
+          const foundNat = cells.findIndex(c => c === 'national' || c === 'nationality' || c === 'country' || c === 'country_name' || c === 'name' || c === 'quốc tịch');
+          if (foundCode >= 0 && foundNat >= 0 && foundCode !== foundNat) {
+            headerIdx = r;
+            codeCol = foundCode;
+            natCol = foundNat;
+            break;
+          }
+        }
+
+        const startRow = headerIdx >= 0 ? headerIdx + 1 : 0;
+        const entries = [];
+        for (let r = startRow; r < rows.length; r++) {
+          const row = rows[r];
+          if (!row) continue;
+          const code = String(row[codeCol] ?? '').trim().toUpperCase();
+          // Giữ nguyên chính xác chuỗi gốc trong cột National (kể cả dấu chấm/khoảng trắng đầu nếu DB định nghĩa vậy)
+          const rawNational = String(row[natCol] ?? '').replace(/[\r\n]+/g, '');
+          const nationalTrimUpper = rawNational.trim().toUpperCase();
+          if (!nationalTrimUpper) continue;
+          // Bỏ qua dòng tiêu đề nếu không phát hiện ở bước trên
+          if (r === 0 && (code === 'CODE' || nationalTrimUpper === 'NATIONAL' || nationalTrimUpper === 'NATIONALITY')) continue;
+          entries.push({ code, national: rawNational });
+        }
+
+        if (entries.length === 0) {
+          throw new Error('Không tìm thấy cặp dữ liệu (code, National) hợp lệ trong file.');
+        }
+
+        state.countryDb = entries;
+        state.countryDbName = file.name;
+        buildCountryDbIndex();
+        localStorage.setItem(COUNTRY_DB_STORAGE_KEY, JSON.stringify({ name: file.name, entries }));
+        updateCountryDbUI();
+
+        // Tự động chuẩn hóa ngay bảng khách hiện có (nếu có)
+        if (state.guests.length > 0) {
+          state.guests.forEach(g => {
+            g.national = normalizeNational(g.national);
+          });
+          renderGuestsTable();
+        }
+
+        showToast(`Đã nạp và lưu ${entries.length} quốc gia từ "${file.name}".`, 'success');
+      } catch (err) {
+        console.error('Lỗi đọc file Country DB:', err);
+        showToast('Không thể đọc file Database Quốc tịch: ' + err.message, 'error');
+      }
+    }
+
+    function cleanCountryToken(str) {
+      return String(str || '')
+        .trim()
+        .toUpperCase()
+        .replace(/[.,()\-_/]+/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+    }
+
+    function stripLeadingTheAndPlural(token) {
+      return token.replace(/^THE\s+/, '').replace(/S$/, '').trim();
+    }
+
+    function expandCanonicalTokens(cleanedToken) {
+      const abbrMap = {
+        S: 'SOUTH',
+        N: 'NORTH',
+        E: 'EAST',
+        W: 'WEST',
+        REP: 'REPUBLIC',
+        FED: 'FEDERATION',
+        IS: 'ISLAND',
+        ISL: 'ISLAND',
+        ST: 'SAINT',
+      };
+      return cleanedToken
+        .split(' ')
+        .filter(t => t && t !== 'THE' && t !== 'OF')
+        .map(t => abbrMap[t] || t)
+        .map(t => (t.length > 3 ? t.replace(/S$/, '') : t))
+        .sort()
+        .join(' ');
+    }
+
+    // Pre-index các nhóm đồng nghĩa 1 lần duy nhất
+    const ALIAS_TOKEN_TO_GROUP_IDX = new Map();
+    COUNTRY_ALIAS_GROUPS.forEach((group, gIdx) => {
+      group.forEach(alias => {
+        const clean = cleanCountryToken(alias);
+        if (clean) ALIAS_TOKEN_TO_GROUP_IDX.set(clean, gIdx);
+        const stem = stripLeadingTheAndPlural(clean);
+        if (stem) ALIAS_TOKEN_TO_GROUP_IDX.set(stem, gIdx);
+      });
+    });
+
+    function buildCountryDbIndex() {
+      if (!state.countryDb || state.countryDb.length === 0) {
+        state.countryDbIndex = null;
+        return;
+      }
+      const byExact = new Map();
+      const byStem = new Map();
+      const byNoSpace = new Map();
+      const byGroupIdx = new Map();
+      const byCanonical = new Map();
+      const validNationalSet = new Set();
+
+      state.countryDb.forEach(entry => {
+        if (entry.national) validNationalSet.add(entry.national);
+        const eCode = cleanCountryToken(entry.code);
+        const eNat = cleanCountryToken(entry.national);
+        const eNatStem = stripLeadingTheAndPlural(eNat);
+        const eNatNoSpace = eNat.replace(/^THE\s+/, '').replace(/\s+/g, '');
+        const eNatCanonical = expandCanonicalTokens(eNat);
+
+        if (eCode && !byExact.has(eCode)) byExact.set(eCode, entry.national);
+        if (eNat && !byExact.has(eNat)) byExact.set(eNat, entry.national);
+        if (eNatStem && !byStem.has(eNatStem)) byStem.set(eNatStem, entry.national);
+        if (eNatNoSpace && !byNoSpace.has(eNatNoSpace)) byNoSpace.set(eNatNoSpace, entry.national);
+        if (eNatCanonical && !byCanonical.has(eNatCanonical)) byCanonical.set(eNatCanonical, entry.national);
+
+        const gIdx = ALIAS_TOKEN_TO_GROUP_IDX.get(eCode) ?? ALIAS_TOKEN_TO_GROUP_IDX.get(eNat) ?? ALIAS_TOKEN_TO_GROUP_IDX.get(eNatStem);
+        if (gIdx !== undefined && !byGroupIdx.has(gIdx)) {
+          byGroupIdx.set(gIdx, entry.national);
+        }
+      });
+
+      state.countryDbIndex = { byExact, byStem, byNoSpace, byGroupIdx, byCanonical, validNationalSet };
+    }
+
+    function normalizeNational(rawVal) {
+      const cleaned = cleanCountryToken(rawVal);
+      if (!cleaned) return '';
+
+      if (state.countryDbIndex) {
+        const idx = state.countryDbIndex;
+        const cleanedNoThe = cleaned.replace(/^THE\s+/, '');
+        const cleanedStem = stripLeadingTheAndPlural(cleaned);
+        const cleanedNoSpace = cleanedNoThe.replace(/\s+/g, '');
+
+        const exactHit = idx.byExact.get(cleaned) || idx.byExact.get(cleanedNoThe);
+        if (exactHit) return exactHit;
+
+        const stemHit = (cleanedStem && idx.byStem.get(cleanedStem)) || (cleanedNoSpace && idx.byNoSpace.get(cleanedNoSpace));
+        if (stemHit) return stemHit;
+
+        const gIdx = ALIAS_TOKEN_TO_GROUP_IDX.get(cleaned) ?? ALIAS_TOKEN_TO_GROUP_IDX.get(cleanedNoThe) ?? ALIAS_TOKEN_TO_GROUP_IDX.get(cleanedStem);
+        if (gIdx !== undefined && idx.byGroupIdx.has(gIdx)) {
+          return idx.byGroupIdx.get(gIdx);
+        }
+
+        const cleanedCanonical = expandCanonicalTokens(cleaned);
+        if (cleanedCanonical && idx.byCanonical.has(cleanedCanonical)) {
+          return idx.byCanonical.get(cleanedCanonical);
+        }
+      }
+
+      return String(rawVal || '').trim().toUpperCase();
+    }
+
+    // =========================================================================
+    // STEP 1: EXCEL TEMPLATE LOADING & COLUMN AUTO-MAPPING
+    // =========================================================================
+    async function handleExcelTemplateUpload(file) {
+      if (!file || !file.name.toLowerCase().endsWith('.xlsx')) {
+        showToast('Vui lòng chọn file Excel mẫu có định dạng .xlsx.', 'warning');
+        return;
+      }
+
+      try {
+        const buffer = await file.arrayBuffer();
+        const wb = new ExcelJS.Workbook();
+        await wb.xlsx.load(buffer.slice(0));
+
+        if (!wb.worksheets || wb.worksheets.length === 0) {
+          throw new Error('File Excel không chứa sheet nào.');
+        }
+
+        state.templateFile = file;
+        state.templateArrayBuffer = buffer;
+        state.templateWorkbook = wb;
+
+        // Đổ danh sách sheet vào dropdown
+        el.sheetSelect.innerHTML = '';
+        wb.worksheets.forEach(ws => {
+          const opt = document.createElement('option');
+          opt.value = ws.name;
+          opt.textContent = ws.name;
+          el.sheetSelect.appendChild(opt);
+        });
+
+        el.excelFilename.textContent = file.name;
+        el.excelInfoCard.classList.remove('hidden');
+        el.clearTemplateBtn.classList.remove('hidden');
+
+        parseTemplateSheet(wb.worksheets[0].name);
+        updateExportModeHint();
+        showToast(`Đã nạp file mẫu "${file.name}" (giữ nguyên 100% định dạng gốc).`, 'success');
+      } catch (err) {
+        console.error('Lỗi đọc file Excel mẫu:', err);
+        showToast('Không thể đọc file Excel mẫu: ' + err.message, 'error');
+      }
+    }
+
+    function parseTemplateSheet(sheetName) {
+      if (!state.templateWorkbook) return;
+      const ws = state.templateWorkbook.getWorksheet(sheetName);
+      if (!ws) return;
+
+      state.selectedSheetName = sheetName;
+      state.templateColumns = [];
+      state.sttColNumber = null;
+
+      // Tìm dòng tiêu đề đầu tiên có dữ liệu (thường là dòng 1)
+      let headerRowIdx = 1;
+      for (let r = 1; r <= Math.min(ws.rowCount || 10, 10); r++) {
+        const row = ws.getRow(r);
+        let nonEmpty = 0;
+        row.eachCell({ includeEmpty: false }, (cell) => {
+          if (String(cell.text || cell.value || '').trim()) nonEmpty++;
+        });
+        if (nonEmpty >= 2) {
+          headerRowIdx = r;
+          break;
+        }
+      }
+
+      state.headerRowIndex = headerRowIdx;
+      state.startRowIndex = headerRowIdx + 1;
+      el.startRowInput.value = state.startRowIndex;
+
+      const headerRow = ws.getRow(headerRowIdx);
+      headerRow.eachCell({ includeEmpty: false }, (cell, colNumber) => {
+        const rawText = (cell.text || (typeof cell.value === 'object' && cell.value?.richText
+          ? cell.value.richText.map(rt => rt.text).join('')
+          : String(cell.value || ''))).replace(/\s+/g, ' ').trim();
+
+        if (rawText) {
+          state.templateColumns.push({ colNumber, header: rawText });
+          const lower = rawText.toLowerCase();
+          if (lower === 'stt' || lower === 'no' || lower === 'no.' || lower === '#') {
+            state.sttColNumber = colNumber;
+          }
+        }
+      });
+
+      el.excelStatsBadge.textContent = `${state.templateColumns.length} cột`;
+
+      // Tự động khớp 7 trường chuẩn vào các cột của file mẫu
+      state.fieldMapping = {};
+      STANDARD_FIELDS.forEach(field => {
+        let matchedCol = '';
+        for (const kw of field.keywords) {
+          const found = state.templateColumns.find(tc => tc.header.toLowerCase().includes(kw));
+          if (found) {
+            matchedCol = found.colNumber;
+            break;
+          }
+        }
+        state.fieldMapping[field.key] = matchedCol;
+      });
+
+      renderMappingList();
+    }
+
+    function clearExcelTemplate() {
+      state.templateFile = null;
+      state.templateArrayBuffer = null;
+      state.templateWorkbook = null;
+      state.selectedSheetName = '';
+      state.templateColumns = [];
+      state.sttColNumber = null;
+      state.fieldMapping = {};
+
+      el.excelInfoCard.classList.add('hidden');
+      el.clearTemplateBtn.classList.add('hidden');
+      el.sheetSelect.innerHTML = '';
+      renderMappingList();
+      updateExportModeHint();
+      showToast('Đã gỡ file Excel mẫu.', 'info');
+    }
+
+    function renderMappingList() {
+      el.mappingList.innerHTML = '';
+
+      STANDARD_FIELDS.forEach(field => {
+        const row = document.createElement('div');
+        row.className = 'flex items-center justify-between gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200/80 dark:border-slate-700/70';
+
+        // Checkbox + tên trường
+        const left = document.createElement('label');
+        left.className = 'flex items-center gap-2 cursor-pointer select-none min-w-0';
+
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.checked = field.enabled;
+        cb.className = 'rounded border-slate-300 dark:border-slate-600 text-indigo-600 focus:ring-indigo-500';
+        cb.addEventListener('change', () => {
+          field.enabled = cb.checked;
+        });
+
+        const lbl = document.createElement('span');
+        lbl.className = 'font-medium text-slate-700 dark:text-slate-200 truncate';
+        lbl.textContent = field.label;
+
+        left.appendChild(cb);
+        left.appendChild(lbl);
+        row.appendChild(left);
+
+        // Cột đích trong file Excel mẫu (nếu đã nạp mẫu)
+        if (state.templateColumns.length > 0) {
+          const sel = document.createElement('select');
+          sel.className = 'w-44 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-lg px-2 py-1 text-xs text-slate-700 dark:text-slate-200 focus:outline-none focus:ring-2 focus:ring-indigo-500';
+
+          const noneOpt = document.createElement('option');
+          noneOpt.value = '';
+          noneOpt.textContent = '-- Không ghi --';
+          sel.appendChild(noneOpt);
+
+          state.templateColumns.forEach(tc => {
+            const opt = document.createElement('option');
+            opt.value = tc.colNumber;
+            opt.textContent = `${colNumberToLetter(tc.colNumber)} · ${tc.header}`;
+            if (String(state.fieldMapping[field.key]) === String(tc.colNumber)) {
+              opt.selected = true;
+            }
+            sel.appendChild(opt);
+          });
+
+          sel.addEventListener('change', () => {
+            state.fieldMapping[field.key] = sel.value ? parseInt(sel.value, 10) : '';
+          });
+
+          row.appendChild(sel);
+        } else {
+          const badge = document.createElement('span');
+          badge.className = 'text-[11px] px-2 py-0.5 rounded-md bg-slate-200/70 dark:bg-slate-700/70 text-slate-500 dark:text-slate-400 shrink-0';
+          badge.textContent = 'Tự khớp khi nạp mẫu';
+          row.appendChild(badge);
+        }
+
+        el.mappingList.appendChild(row);
+      });
+    }
+
+    function updateExportModeHint() {
+      if (state.templateFile) {
+        el.exportModeHint.innerHTML = `Đang dùng mẫu <strong class="text-emerald-600 dark:text-emerald-400">${escapeHtml(state.templateFile.name)}</strong>: giữ nguyên 100% định dạng gốc.`;
+      } else {
+        el.exportModeHint.textContent = 'Chưa có file mẫu: sẽ tự tạo file Excel mới khi xuất.';
+      }
+    }
+
+    // =========================================================================
+    // STEP 2: MULTI-SOURCE DATA INPUT (PDF, IMAGE, WORD, EXCEL, PPTX, MSG, ARCHIVE, PASTE)
+    // =========================================================================
+    const ARCHIVE_INNER_EXT_REGEX = /\.(pdf|jpg|jpeg|png|webp|mp3|wav|m4a|ogg|webm|aac|flac|docx|xlsx|xls|csv|pptx|msg|txt|zip|7z|rar|tar|gz|tgz|bz2|xz)$/i;
+    const HEAVY_ARCHIVE_EXT_REGEX = /\.(7z|rar|tar|gz|tgz|bz2|xz)$/i;
+    const AUDIO_EXT_REGEX = /\.(mp3|wav|m4a|ogg|webm|aac|flac)$/i;
+    let cachedSevenZipFactory = null;
+
+    function guessMimeType(filename) {
+      const lower = String(filename || '').toLowerCase();
+      if (lower.endsWith('.pdf')) return 'application/pdf';
+      if (lower.endsWith('.jpg') || lower.endsWith('.jpeg')) return 'image/jpeg';
+      if (lower.endsWith('.png')) return 'image/png';
+      if (lower.endsWith('.webp')) return 'image/webp';
+      if (lower.endsWith('.mp3')) return 'audio/mpeg';
+      if (lower.endsWith('.wav')) return 'audio/wav';
+      if (lower.endsWith('.m4a')) return 'audio/mp4';
+      if (lower.endsWith('.ogg')) return 'audio/ogg';
+      if (lower.endsWith('.webm')) return 'audio/webm';
+      if (lower.endsWith('.aac')) return 'audio/aac';
+      if (lower.endsWith('.flac')) return 'audio/flac';
+      if (lower.endsWith('.txt') || lower.endsWith('.csv')) return 'text/plain';
+      return '';
+    }
+
+    function isSystemJunkFile(path) {
+      const normalized = String(path || '').replace(/\\/g, '/');
+      const parts = normalized.split('/');
+      const base = parts[parts.length - 1] || '';
+      if (!base) return true;
+      if (parts.some(p => p === '__MACOSX')) return true;
+      if (base.startsWith('._') || base === '.DS_Store' || base.toLowerCase() === 'thumbs.db') return true;
+      return false;
+    }
+
+    async function handleSourceFiles(fileList, depth = 0) {
+      const files = Array.from(fileList);
+      let addedCount = 0;
+
+      for (const file of files) {
+        const lower = file.name.toLowerCase();
+        const id = 'src_' + Date.now() + '_' + Math.random().toString(36).slice(2, 7);
+
+        try {
+          if (lower.endsWith('.zip')) {
+            if (depth >= 3) {
+              showToast(`Bỏ qua tệp nén lồng nhau quá sâu: "${file.name}".`, 'warning');
+              continue;
+            }
+            showToast(`Đang giải nén "${file.name}"...`, 'info');
+            const extractedFiles = await extractZipArchive(file);
+            if (extractedFiles.length > 0) {
+              await handleSourceFiles(extractedFiles, depth + 1);
+            } else {
+              showToast(`Không tìm thấy tệp dữ liệu hợp lệ bên trong "${file.name}".`, 'warning');
+            }
+          } else if (HEAVY_ARCHIVE_EXT_REGEX.test(lower)) {
+            if (depth >= 3) {
+              showToast(`Bỏ qua tệp nén lồng nhau quá sâu: "${file.name}".`, 'warning');
+              continue;
+            }
+            showToast(`Đang nạp bộ giải nén và mở "${file.name}"...`, 'info');
+            const extractedFiles = await extractHeavyArchiveWith7zWasm(file);
+            if (extractedFiles.length > 0) {
+              await handleSourceFiles(extractedFiles, depth + 1);
+            } else {
+              showToast(`Không tìm thấy tệp dữ liệu hợp lệ bên trong "${file.name}".`, 'warning');
+            }
+          } else if (lower.endsWith('.pdf')) {
+            const base64 = await fileToBase64(file);
+            state.sourceItems.push({
+              id,
+              type: 'pdf',
+              name: file.name,
+              mimeType: 'application/pdf',
+              base64,
+            });
+            addedCount++;
+          } else if (/\.(jpg|jpeg|png|webp)$/.test(lower) || file.type.startsWith('image/')) {
+            const compressed = await compressImageToBase64(file, 1600, 0.82);
+            const previewUrl = URL.createObjectURL(file);
+            state.sourceItems.push({
+              id,
+              type: 'image',
+              name: file.name,
+              mimeType: compressed.mimeType,
+              base64: compressed.base64,
+              previewUrl,
+            });
+            addedCount++;
+          } else if (AUDIO_EXT_REGEX.test(lower) || (file.type && file.type.startsWith('audio/'))) {
+            const base64 = await fileToBase64(file);
+            state.sourceItems.push({
+              id,
+              type: 'audio',
+              name: file.name,
+              mimeType: file.type || guessMimeType(file.name) || 'audio/mpeg',
+              base64,
+            });
+            addedCount++;
+          } else if (lower.endsWith('.docx')) {
+            const arrayBuffer = await file.arrayBuffer();
+            const result = await mammoth.extractRawText({ arrayBuffer });
+            state.sourceItems.push({
+              id,
+              type: 'docx',
+              name: file.name,
+              mimeType: 'text/plain',
+              text: result.value || '',
+            });
+            addedCount++;
+          } else if (lower.endsWith('.xlsx') || lower.endsWith('.xls') || lower.endsWith('.csv')) {
+            const arrayBuffer = await file.arrayBuffer();
+            const wb = XLSX.read(arrayBuffer, { type: 'array' });
+            const chunks = [];
+            wb.SheetNames.forEach(sheetName => {
+              const sheet = wb.Sheets[sheetName];
+              const csv = XLSX.utils.sheet_to_csv(sheet, { blankrows: false });
+              if (csv && csv.trim()) {
+                chunks.push(`[Sheet: ${sheetName}]\n${csv.trim()}`);
+              }
+            });
+            state.sourceItems.push({
+              id,
+              type: 'excel',
+              name: file.name,
+              mimeType: 'text/plain',
+              text: chunks.join('\n\n'),
+            });
+            addedCount++;
+          } else if (lower.endsWith('.pptx')) {
+            const extracted = await extractPptxContent(file);
+            if (extracted.text) {
+              state.sourceItems.push({
+                id,
+                type: 'pptx',
+                name: file.name,
+                mimeType: 'text/plain',
+                text: extracted.text,
+              });
+              addedCount++;
+            }
+            extracted.images.forEach((img, idx) => {
+              state.sourceItems.push({
+                id: `${id}_img_${idx}`,
+                type: 'image',
+                name: `${file.name} (Ảnh ${idx + 1})`,
+                mimeType: img.mimeType,
+                base64: img.base64,
+                previewUrl: img.previewUrl,
+              });
+              addedCount++;
+            });
+            if (!extracted.text && extracted.images.length === 0) {
+              showToast(`Không tìm thấy chữ hoặc ảnh trong "${file.name}".`, 'warning');
+            }
+          } else if (lower.endsWith('.msg')) {
+            const msgData = await extractMsgContent(file);
+            if (msgData.text) {
+              state.sourceItems.push({
+                id,
+                type: 'msg',
+                name: file.name,
+                mimeType: 'text/plain',
+                text: msgData.text,
+              });
+              addedCount++;
+            }
+            if (msgData.attachments && msgData.attachments.length > 0) {
+              const validAttachFiles = msgData.attachments
+                .filter(att => !isSystemJunkFile(att.filename) && ARCHIVE_INNER_EXT_REGEX.test(att.filename))
+                .map(att => new File([att.data], `${file.name} » ${att.filename}`, { type: att.mimeType || guessMimeType(att.filename) }));
+
+              if (validAttachFiles.length > 0) {
+                await handleSourceFiles(validAttachFiles, depth + 1);
+              }
+            }
+            if (!msgData.text && (!msgData.attachments || msgData.attachments.length === 0)) {
+              showToast(`Không trích xuất được nội dung hoặc tệp đính kèm từ "${file.name}".`, 'warning');
+            }
+          } else if (lower.endsWith('.txt')) {
+            const text = await file.text();
+            state.sourceItems.push({
+              id,
+              type: 'txt',
+              name: file.name,
+              mimeType: 'text/plain',
+              text,
+            });
+            addedCount++;
+          } else {
+            showToast(`Định dạng tệp "${file.name}" chưa được hỗ trợ.`, 'warning');
+          }
+        } catch (err) {
+          console.error('Lỗi đọc tệp nguồn:', file.name, err);
+          showToast(`Không thể đọc tệp "${file.name}": ${err.message}`, 'error');
+        }
+      }
+
+      if (addedCount > 0) {
+        renderSourceQueue();
+        if (depth === 0) {
+          showToast(`Đã thêm ${addedCount} nguồn dữ liệu vào hàng đợi.`, 'success');
+        }
+      }
+    }
+
+    /**
+     * Giải nén tệp .zip bằng JSZip (tốc độ cao, giữ cấu trúc thư mục con, tự lọc file rác hệ thống)
+     */
+    async function extractZipArchive(file) {
+      const zip = await JSZip.loadAsync(await file.arrayBuffer());
+      const extractedFiles = [];
+      const entries = Object.values(zip.files);
+
+      for (const entry of entries) {
+        if (entry.dir) continue;
+        if (isSystemJunkFile(entry.name)) continue;
+        if (!ARCHIVE_INNER_EXT_REGEX.test(entry.name)) continue;
+
+        const cleanName = entry.name.split('/').pop() || entry.name;
+        const data = await entry.async('uint8array');
+        if (data && data.length > 0) {
+          extractedFiles.push(
+            new File([data], `${file.name} » ${cleanName}`, { type: guessMimeType(cleanName) })
+          );
+        }
+      }
+
+      return extractedFiles;
+    }
+
+    /**
+     * Giải nén tệp .7z, .rar, .tar, .gz, .tgz, .bz2, .xz ngay trên trình duyệt bằng 7z-wasm (nạp động khi cần)
+     */
+    async function extractHeavyArchiveWith7zWasm(file) {
+      const baseCdn = 'https://cdn.jsdelivr.net/npm/7z-wasm@1.2.0/';
+      try {
+        if (!cachedSevenZipFactory) {
+          const mod = await import(`${baseCdn}7zz.es6.js`);
+          cachedSevenZipFactory = mod.default || mod;
+        }
+      } catch (loadErr) {
+        console.error('Không tải được 7z-wasm:', loadErr);
+        throw new Error('Không thể tải bộ giải nén 7z/RAR (cần kết nối Internet). Bạn có thể giải nén thủ công hoặc dùng định dạng .zip.');
+      }
+
+      const sevenZip = await cachedSevenZipFactory({
+        locateFile: (path) => `${baseCdn}${path}`,
+        print: () => {},
+        printErr: () => {},
+      });
+
+      const workDir = `/work_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`;
+      const outDir = `${workDir}/out`;
+      const extMatch = file.name.match(/(\.[a-z0-9]+)$/i);
+      const safeExt = extMatch ? extMatch[1].toLowerCase() : '.bin';
+      const inPath = `${workDir}/archive${safeExt}`;
+
+      try {
+        sevenZip.FS.mkdir(workDir);
+        sevenZip.FS.mkdir(outDir);
+        const bytes = new Uint8Array(await file.arrayBuffer());
+        sevenZip.FS.writeFile(inPath, bytes);
+
+        const exitCode = sevenZip.callMain(['x', inPath, `-o${outDir}`, '-y', '-p']);
+        if (exitCode !== 0 && exitCode !== undefined) {
+          throw new Error('Tệp nén bị lỗi, định dạng chưa hỗ trợ hoặc đang đặt mật khẩu bảo vệ.');
+        }
+
+        const extractedFiles = [];
+        function walkDir(dirPath) {
+          const items = sevenZip.FS.readdir(dirPath);
+          for (const item of items) {
+            if (item === '.' || item === '..') continue;
+            const fullPath = `${dirPath}/${item}`;
+            const stat = sevenZip.FS.stat(fullPath);
+            if (sevenZip.FS.isDir(stat.mode)) {
+              walkDir(fullPath);
+            } else {
+              if (isSystemJunkFile(fullPath)) continue;
+              if (!ARCHIVE_INNER_EXT_REGEX.test(item)) continue;
+              const content = sevenZip.FS.readFile(fullPath);
+              if (content && content.length > 0) {
+                extractedFiles.push(
+                  new File([content], `${file.name} » ${item}`, { type: guessMimeType(item) })
+                );
+              }
+            }
+          }
+        }
+
+        walkDir(outDir);
+        return extractedFiles;
+      } finally {
+        // Dọn dẹp hệ thống tệp ảo trong bộ nhớ WASM
+        try {
+          function rmDirRecursive(dirPath) {
+            const items = sevenZip.FS.readdir(dirPath);
+            for (const item of items) {
+              if (item === '.' || item === '..') continue;
+              const fullPath = `${dirPath}/${item}`;
+              const stat = sevenZip.FS.stat(fullPath);
+              if (sevenZip.FS.isDir(stat.mode)) {
+                rmDirRecursive(fullPath);
+              } else {
+                sevenZip.FS.unlink(fullPath);
+              }
+            }
+            sevenZip.FS.rmdir(dirPath);
+          }
+          rmDirRecursive(workDir);
+        } catch (_) {}
+      }
+    }
+
+    /**
+     * Đọc cả nội dung chữ (slide XML) lẫn hình ảnh chèn trong file PowerPoint (.pptx)
+     */
+    async function extractPptxContent(file) {
+      const zip = await JSZip.loadAsync(await file.arrayBuffer());
+      const slidePaths = Object.keys(zip.files)
+        .filter(p => /^ppt\/slides\/slide\d+\.xml$/i.test(p))
+        .sort((a, b) => {
+          const na = parseInt(a.match(/slide(\d+)\.xml/i)[1], 10);
+          const nb = parseInt(b.match(/slide(\d+)\.xml/i)[1], 10);
+          return na - nb;
+        });
+
+      const parser = new DOMParser();
+      const textBlocks = [];
+
+      for (let i = 0; i < slidePaths.length; i++) {
+        const xmlStr = await zip.files[slidePaths[i]].async('string');
+        const doc = parser.parseFromString(xmlStr, 'application/xml');
+        const paragraphs = Array.from(doc.getElementsByTagName('a:p'));
+        const lines = [];
+        paragraphs.forEach(p => {
+          const texts = Array.from(p.getElementsByTagName('a:t')).map(t => t.textContent || '');
+          const line = texts.join('').trim();
+          if (line) lines.push(line);
+        });
+        if (lines.length > 0) {
+          textBlocks.push(`[Slide ${i + 1}]\n${lines.join('\n')}`);
+        }
+      }
+
+      // Trích xuất ảnh hộ chiếu/booking chèn trong ppt/media/
+      const mediaPaths = Object.keys(zip.files)
+        .filter(p => /^ppt\/media\/.+\.(jpg|jpeg|png|webp)$/i.test(p))
+        .sort();
+
+      const images = [];
+      for (const mp of mediaPaths) {
+        const ext = mp.split('.').pop().toLowerCase();
+        const origMime = ext === 'png' ? 'image/png' : (ext === 'webp' ? 'image/webp' : 'image/jpeg');
+        const rawBlob = await zip.files[mp].async('blob');
+        const typedBlob = new Blob([rawBlob], { type: origMime });
+        const compressed = await compressImageToBase64(typedBlob, 1600, 0.82);
+        const previewUrl = URL.createObjectURL(typedBlob);
+        images.push({ mimeType: compressed.mimeType, base64: compressed.base64, previewUrl });
+      }
+
+      return {
+        text: textBlocks.join('\n\n'),
+        images,
+      };
+    }
+
+    /**
+     * Bộ giải mã tệp Email Outlook (.msg - chuẩn OLE2 / CFBF) thuần JavaScript:
+     * - Trích xuất Tiêu đề (Subject), Người gửi (Sender), Nội dung văn bản & bảng HTML.
+     * - Tự động bung toàn bộ tệp đính kèm (PDF, Ảnh hộ chiếu, Word, Excel...) bên trong email.
+     */
+    async function extractMsgContent(file) {
+      const buffer = await file.arrayBuffer();
+      const view = new DataView(buffer);
+      const bytes = new Uint8Array(buffer);
+
+      // Kiểm tra chữ ký OLE2 (D0 CF 11 E0 A1 B1 1A E1)
+      const sig = [0xD0, 0xCF, 0x11, 0xE0, 0xA1, 0xB1, 0x1A, 0xE1];
+      for (let i = 0; i < 8; i++) {
+        if (bytes[i] !== sig[i]) {
+          throw new Error('Tệp không đúng định dạng Microsoft Outlook .msg (OLE2).');
+        }
+      }
+
+      const sectorShift = view.getUint16(0x1E, true);
+      const miniSectorShift = view.getUint16(0x20, true);
+      const sectorSize = 1 << sectorShift;
+      const miniSectorSize = 1 << miniSectorShift;
+      const firstDirSector = view.getInt32(0x30, true);
+      const miniStreamCutoff = view.getUint32(0x38, true);
+      const firstMiniFatSector = view.getInt32(0x3C, true);
+      const firstDifatSector = view.getInt32(0x44, true);
+      const numDifatSectors = view.getUint32(0x48, true);
+
+      // 1. Thu thập danh sách FAT sectors từ Header (109 mục) + chuỗi DIFAT mở rộng
+      const fatSectors = [];
+      for (let i = 0; i < 109; i++) {
+        const sec = view.getInt32(0x4C + i * 4, true);
+        if (sec >= 0) fatSectors.push(sec);
+      }
+      let difatSec = firstDifatSector;
+      for (let d = 0; d < numDifatSectors && difatSec >= 0; d++) {
+        const offset = (difatSec + 1) * sectorSize;
+        const count = (sectorSize / 4) - 1;
+        for (let i = 0; i < count; i++) {
+          if (offset + i * 4 + 4 > bytes.length) break;
+          const sec = view.getInt32(offset + i * 4, true);
+          if (sec >= 0) fatSectors.push(sec);
+        }
+        difatSec = view.getInt32(offset + count * 4, true);
+      }
+
+      // 2. Xây dựng bảng FAT
+      const entriesPerSector = sectorSize / 4;
+      const fat = new Int32Array(fatSectors.length * entriesPerSector);
+      fatSectors.forEach((sec, idx) => {
+        const offset = (sec + 1) * sectorSize;
+        for (let i = 0; i < entriesPerSector; i++) {
+          if (offset + i * 4 + 4 <= bytes.length) {
+            fat[idx * entriesPerSector + i] = view.getInt32(offset + i * 4, true);
+          } else {
+            fat[idx * entriesPerSector + i] = -1;
+          }
+        }
+      });
+
+      function readFatChain(startSec, maxBytes) {
+        if (startSec < 0) return new Uint8Array(0);
+        const chunks = [];
+        let total = 0;
+        let sec = startSec;
+        const seen = new Set();
+        while (sec >= 0 && sec < fat.length && !seen.has(sec)) {
+          seen.add(sec);
+          const offset = (sec + 1) * sectorSize;
+          if (offset >= bytes.length) break;
+          const end = Math.min(offset + sectorSize, bytes.length);
+          chunks.push(bytes.subarray(offset, end));
+          total += (end - offset);
+          if (maxBytes !== undefined && total >= maxBytes) break;
+          sec = fat[sec];
+        }
+        const outLen = maxBytes !== undefined ? Math.min(total, maxBytes) : total;
+        const out = new Uint8Array(outLen);
+        let pos = 0;
+        for (const chunk of chunks) {
+          const take = Math.min(chunk.length, outLen - pos);
+          if (take <= 0) break;
+          out.set(chunk.subarray(0, take), pos);
+          pos += take;
+        }
+        return out;
+      }
+
+      // 3. Đọc Directory Entries (mỗi entry dài 128 bytes)
+      const dirBytes = readFatChain(firstDirSector);
+      const dirView = new DataView(dirBytes.buffer, dirBytes.byteOffset, dirBytes.byteLength);
+      const utf16Decoder = new TextDecoder('utf-16le');
+      const utf8Decoder = new TextDecoder('utf-8', { fatal: false });
+      const dirEntries = [];
+
+      for (let off = 0; off + 128 <= dirBytes.length; off += 128) {
+        const nameLen = dirView.getUint16(off + 64, true);
+        const objType = dirBytes[off + 66];
+        const leftId = dirView.getInt32(off + 68, true);
+        const rightId = dirView.getInt32(off + 72, true);
+        const childId = dirView.getInt32(off + 76, true);
+        const startSector = dirView.getInt32(off + 116, true);
+        const streamSize = dirView.getUint32(off + 120, true);
+
+        let name = '';
+        if (nameLen >= 2 && nameLen <= 64) {
+          name = utf16Decoder.decode(dirBytes.subarray(off, off + nameLen - 2));
+        }
+        dirEntries.push({ name, objType, leftId, rightId, childId, startSector, streamSize });
+      }
+
+      if (dirEntries.length === 0) return { text: '', attachments: [] };
+
+      // 4. Đọc MiniStream & MiniFAT (dành cho các stream < 4096 bytes)
+      const rootEntry = dirEntries[0];
+      const miniStream = rootEntry.startSector >= 0 ? readFatChain(rootEntry.startSector, rootEntry.streamSize) : new Uint8Array(0);
+      const miniFatBytes = firstMiniFatSector >= 0 ? readFatChain(firstMiniFatSector) : new Uint8Array(0);
+      const miniFat = new Int32Array(miniFatBytes.buffer, miniFatBytes.byteOffset, Math.floor(miniFatBytes.byteLength / 4));
+
+      function readEntryStream(entry) {
+        if (!entry || entry.streamSize === 0 || entry.startSector < 0) return new Uint8Array(0);
+        if (entry.objType !== 5 && entry.streamSize < miniStreamCutoff) {
+          const out = new Uint8Array(entry.streamSize);
+          let pos = 0;
+          let sec = entry.startSector;
+          const seen = new Set();
+          while (sec >= 0 && sec < miniFat.length && pos < entry.streamSize && !seen.has(sec)) {
+            seen.add(sec);
+            const off = sec * miniSectorSize;
+            if (off >= miniStream.length) break;
+            const take = Math.min(miniSectorSize, entry.streamSize - pos, miniStream.length - off);
+            out.set(miniStream.subarray(off, off + take), pos);
+            pos += take;
+            sec = miniFat[sec];
+          }
+          return out;
+        }
+        return readFatChain(entry.startSector, entry.streamSize);
+      }
+
+      function collectChildren(startId) {
+        const result = [];
+        const stack = [startId];
+        const visited = new Set();
+        while (stack.length > 0) {
+          const id = stack.pop();
+          if (id < 0 || id >= dirEntries.length || visited.has(id)) continue;
+          visited.add(id);
+          const entry = dirEntries[id];
+          result.push(entry);
+          if (entry.leftId >= 0) stack.push(entry.leftId);
+          if (entry.rightId >= 0) stack.push(entry.rightId);
+        }
+        return result;
+      }
+
+      function decodePropString(entry) {
+        const raw = readEntryStream(entry);
+        if (raw.length === 0) return '';
+        const upperName = entry.name.toUpperCase();
+        if (upperName.endsWith('001F')) {
+          return utf16Decoder.decode(raw).replace(/\0+$/g, '').trim();
+        }
+        return utf8Decoder.decode(raw).replace(/\0+$/g, '').trim();
+      }
+
+      function htmlToReadableText(htmlStr) {
+        if (!htmlStr) return '';
+        const doc = new DOMParser().parseFromString(htmlStr, 'text/html');
+        doc.querySelectorAll('script, style').forEach(n => n.remove());
+        doc.querySelectorAll('tr').forEach(tr => {
+          const cells = Array.from(tr.querySelectorAll('th, td')).map(td => td.textContent.replace(/\s+/g, ' ').trim());
+          if (cells.length > 0) {
+            tr.replaceWith(doc.createTextNode('\n' + cells.join(' | ') + '\n'));
+          }
+        });
+        return (doc.body?.textContent || '').replace(/\n{3,}/g, '\n\n').trim();
+      }
+
+      // 5. Đọc thông tin email chính & các thư mục tệp đính kèm
+      const rootChildren = collectChildren(rootEntry.childId);
+      let subject = '';
+      let sender = '';
+      let bodyText = '';
+      let bodyHtml = '';
+      const attachments = [];
+
+      for (const child of rootChildren) {
+        const upper = child.name.toUpperCase();
+
+        if (child.objType === 2) {
+          if (upper === '__SUBSTG1.0_0037001F' || upper === '__SUBSTG1.0_0037001E') {
+            subject = decodePropString(child);
+          } else if (upper === '__SUBSTG1.0_0C1A001F' || upper === '__SUBSTG1.0_0C1A001E' || upper === '__SUBSTG1.0_0C1F001F') {
+            if (!sender) sender = decodePropString(child);
+          } else if (upper === '__SUBSTG1.0_1000001F' || upper === '__SUBSTG1.0_1000001E') {
+            bodyText = decodePropString(child);
+          } else if (upper === '__SUBSTG1.0_1013001F' || upper === '__SUBSTG1.0_1013001E' || upper === '__SUBSTG1.0_10130102') {
+            bodyHtml = decodePropString(child);
+          }
+        } else if (child.objType === 1 && upper.startsWith('__ATTACH_VERSION1.0_')) {
+          const attChildren = collectChildren(child.childId);
+          let filename = '';
+          let mimeType = '';
+          let data = null;
+
+          for (const ac of attChildren) {
+            if (ac.objType !== 2) continue;
+            const aUpper = ac.name.toUpperCase();
+            if (aUpper === '__SUBSTG1.0_3707001F' || aUpper === '__SUBSTG1.0_3707001E') {
+              filename = decodePropString(ac);
+            } else if ((aUpper === '__SUBSTG1.0_3704001F' || aUpper === '__SUBSTG1.0_3704001E') && !filename) {
+              filename = decodePropString(ac);
+            } else if (aUpper === '__SUBSTG1.0_370E001F' || aUpper === '__SUBSTG1.0_370E001E') {
+              mimeType = decodePropString(ac);
+            } else if (aUpper === '__SUBSTG1.0_37010102') {
+              data = readEntryStream(ac);
+            }
+          }
+
+          if (filename && data && data.length > 0) {
+            attachments.push({ filename, mimeType, data });
+          }
+        }
+      }
+
+      const readableBody = bodyHtml ? htmlToReadableText(bodyHtml) : bodyText;
+      const finalBody = (readableBody && readableBody.length >= bodyText.length * 0.5) ? readableBody : (bodyText || readableBody);
+
+      const headerLines = [];
+      if (subject) headerLines.push(`Subject: ${subject}`);
+      if (sender) headerLines.push(`From: ${sender}`);
+      const fullText = [headerLines.join('\n'), finalBody].filter(Boolean).join('\n\n').trim();
+
+      return { text: fullText, attachments };
+    }
+
+    async function handleGlobalPaste(event) {
+      const items = event.clipboardData?.items;
+      if (!items) return;
+
+      const imageFiles = [];
+      for (const item of items) {
+        if (item.type && item.type.startsWith('image/')) {
+          const blob = item.getAsFile();
+          if (blob) {
+            const ext = item.type.split('/')[1] || 'png';
+            const namedFile = new File([blob], `Anh_dan_${new Date().toLocaleTimeString('vi-VN').replace(/:/g, '-')}.${ext}`, { type: item.type });
+            imageFiles.push(namedFile);
+          }
+        }
+      }
+
+      if (imageFiles.length > 0) {
+        event.preventDefault();
+        await handleSourceFiles(imageFiles);
+      }
+    }
+
+    function renderSourceQueue() {
+      el.sourceCount.textContent = state.sourceItems.length;
+
+      if (state.sourceItems.length === 0) {
+        el.sourceQueueWrapper.classList.add('hidden');
+        el.clearSourcesBtn.classList.add('hidden');
+        el.sourceQueueList.innerHTML = '';
+        return;
+      }
+
+      el.sourceQueueWrapper.classList.remove('hidden');
+      el.clearSourcesBtn.classList.remove('hidden');
+      el.sourceQueueList.innerHTML = '';
+
+      state.sourceItems.forEach(item => {
+        const chip = document.createElement('div');
+        chip.className = 'inline-flex items-center gap-2 pl-2 pr-1.5 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 shadow-xs text-xs max-w-[230px]';
+
+        if (item.type === 'image' && item.previewUrl) {
+          const img = document.createElement('img');
+          img.src = item.previewUrl;
+          img.alt = item.name;
+          img.className = 'w-6 h-6 rounded-md object-cover border border-slate-200 dark:border-slate-700 shrink-0';
+          chip.appendChild(img);
+        } else {
+          const badge = document.createElement('span');
+          const colors = {
+            pdf: 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300',
+            audio: 'bg-purple-100 text-purple-700 dark:bg-purple-900/50 dark:text-purple-300',
+            docx: 'bg-blue-100 text-blue-700 dark:bg-blue-900/50 dark:text-blue-300',
+            excel: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300',
+            pptx: 'bg-amber-100 text-amber-700 dark:bg-amber-900/50 dark:text-amber-300',
+            msg: 'bg-sky-100 text-sky-700 dark:bg-sky-900/50 dark:text-sky-300',
+            txt: 'bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300',
+          };
+          badge.className = `px-1.5 py-0.5 rounded-md font-bold text-[10px] uppercase shrink-0 ${colors[item.type] || colors.txt}`;
+          badge.textContent = item.type;
+          chip.appendChild(badge);
+        }
+
+        const nameSpan = document.createElement('span');
+        nameSpan.className = 'truncate text-slate-700 dark:text-slate-200 font-medium';
+        nameSpan.title = item.name;
+        nameSpan.textContent = item.name;
+        chip.appendChild(nameSpan);
+
+        const removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.className = 'p-0.5 rounded-md text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition shrink-0';
+        removeBtn.innerHTML = '&times;';
+        removeBtn.title = 'Xóa nguồn này';
+        removeBtn.addEventListener('click', () => {
+          if (item.previewUrl) URL.revokeObjectURL(item.previewUrl);
+          state.sourceItems = state.sourceItems.filter(s => s.id !== item.id);
+          renderSourceQueue();
+        });
+        chip.appendChild(removeBtn);
+
+        el.sourceQueueList.appendChild(chip);
+      });
+    }
+
+    // =========================================================================
+    // GEMINI INTERACTIONS API CLIENT & MULTI-SOURCE EXTRACTION
+    // =========================================================================
+    const MODEL_PROFILES = {
+      fast: [
+        { name: 'gemini-3.5-flash-lite', thinkingLevel: 'minimal' },
+        { name: 'gemini-4-hydrogen',     thinkingLevel: 'low' },
+        { name: 'gemini-4-argon',        thinkingLevel: 'low' },
+      ],
+      balanced: [
+        { name: 'gemini-4-hydrogen',     thinkingLevel: 'low' },
+        { name: 'gemini-3.5-flash-lite', thinkingLevel: 'low' },
+        { name: 'gemini-4-argon',        thinkingLevel: 'medium' },
+      ],
+      deep: [
+        { name: 'gemini-4-hydrogen',     thinkingLevel: 'high' },
+        { name: 'gemini-4-argon',        thinkingLevel: 'high' },
+      ],
+    };
+
+    function extractTextFromInteraction(interaction) {
+      if (!interaction) return '';
+      if (typeof interaction.output_text === 'string' && interaction.output_text) {
+        return interaction.output_text;
+      }
+      if (Array.isArray(interaction.steps)) {
+        const chunks = interaction.steps
+          .filter(s => s && s.type === 'model_output' && Array.isArray(s.content))
+          .flatMap(s => s.content)
+          .filter(c => c && c.type === 'text' && typeof c.text === 'string')
+          .map(c => c.text);
+        if (chunks.length > 0) return chunks.join('');
+      }
+      return interaction?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+    }
+
+    function parseJsonSafe(rawText, fallbackMatchRegex = /[\[{][\s\S]*[\]}]/) {
+      try {
+        return JSON.parse(rawText);
+      } catch (_) {
+        const match = String(rawText || '').match(fallbackMatchRegex);
+        if (match) return JSON.parse(match[0]);
+        throw new Error('Không thể phân tích JSON từ phản hồi Gemini AI.');
+      }
+    }
+
+    function buildDynamicExtractionConfig() {
+      const activeFields = STANDARD_FIELDS.filter(f => f.enabled);
+      const effectiveFields = activeFields.length > 0 ? activeFields : STANDARD_FIELDS;
+
+      const fieldRuleMap = {
+        fullName:  '- fullName: Viết IN HOA toàn bộ (UPPERCASE), không dấu thừa. Với hộ chiếu có Surname / Given names / Middle name, ghép đầy đủ (ưu tiên đối chiếu cả vùng chữ in và dòng MRZ ở cuối hộ chiếu).',
+        gender:    '- gender: Chỉ dùng đúng "Male" hoặc "Female" (nếu không rõ thì để chuỗi rỗng "").',
+        dob:       '- dob: Chuẩn hóa đúng định dạng dd/MM/yyyy (ví dụ 20/05/1962). Đối chiếu với MRZ nếu có để tránh đọc nhầm ngày/tháng.',
+        passport:  '- passport: Số hộ chiếu / CCCD chính xác từng ký tự (đối chiếu kỹ số 0 và chữ O, số 1 và chữ I với dòng MRZ nếu có).',
+        dateIssue: '- dateIssue: Ngày cấp hộ chiếu định dạng dd/MM/yyyy (nếu nguồn không có thông tin này thì để chuỗi rỗng "").',
+        visaValid: '- visaValid: Ngày hết hạn hộ chiếu (Valid until / Date of expiry) hoặc hạn Visa định dạng dd/MM/yyyy (nếu nguồn không có thì để chuỗi rỗng "").',
+        national:  '- national: Trả về mã quốc gia ISO-3/ISO-2 trên hộ chiếu (như PHL, KOR, NLD, JPN, VNM) hoặc tên quốc gia tiếng Anh IN HOA chuẩn (như PHILIPPINES, SOUTH KOREA, NETHERLANDS, VIETNAM, USA...). Hệ thống sẽ tự động đối chiếu vào Database Quốc tịch.',
+      };
+
+      const rules = effectiveFields.map(f => fieldRuleMap[f.key]).filter(Boolean);
+      rules.push('- source: Tên ngắn gọn của tệp/nguồn chứa thông tin khách đó (ví dụ: "PDF trang 1", "Ảnh hộ chiếu", "Email .msg", "Ghi âm").');
+
+      const systemInstruction = `Bạn là chuyên gia trích xuất dữ liệu hộ chiếu và danh sách khách hàng với độ chính xác tuyệt đối.
+Đọc TẤT CẢ các nguồn đầu vào được cung cấp (tài liệu, ảnh, ghi âm, văn bản) và tổng hợp thành MỘT mảng JSON duy nhất chứa mọi khách hàng tìm được (không bỏ sót trang nào trong PDF nhiều trang hoặc dòng nào trong bảng/email).
+
+QUY TẮC CHUẨN HÓA BẮT BUỘC:
+${rules.join('\n')}`;
+
+      const properties = {};
+      const required = [];
+      effectiveFields.forEach(f => {
+        properties[f.key] = { type: 'string' };
+        required.push(f.key);
+      });
+      properties.source = { type: 'string' };
+      required.push('source');
+
+      return {
+        systemInstruction,
+        responseFormat: {
+          type: 'text',
+          mime_type: 'application/json',
+          schema: {
+            type: 'array',
+            items: {
+              type: 'object',
+              properties,
+              required,
+            },
+          },
+        },
+      };
+    }
+
+    function chunkLargeText(item, maxChars = 22000) {
+      const text = String(item.text || '');
+      if (text.length <= maxChars) return [item];
+
+      const lines = text.split(/\r?\n/);
+      // Nếu là dữ liệu bảng CSV (excel/txt), giữ lại dòng tiêu đề đầu tiên cho mỗi mảnh cắt
+      const headerLine = (item.type === 'excel' && lines.length > 1) ? lines[0] : '';
+      const chunks = [];
+      let current = [];
+      let currentLen = 0;
+
+      for (let i = 0; i < lines.length; i++) {
+        const line = lines[i];
+        if (currentLen + line.length + 1 > maxChars && current.length > 0) {
+          chunks.push(current.join('\n'));
+          current = headerLine && i > 0 ? [headerLine] : [];
+          currentLen = current.reduce((s, l) => s + l.length + 1, 0);
+        }
+        current.push(line);
+        currentLen += line.length + 1;
+      }
+      if (current.length > 0) chunks.push(current.join('\n'));
+
+      return chunks.map((chunkText, idx) => ({
+        ...item,
+        id: `${item.id}_chunk_${idx}`,
+        name: `${item.name} (Phần ${idx + 1}/${chunks.length})`,
+        text: chunkText,
+      }));
+    }
+
+    function buildExtractionBatches(sourceItems, pastedText) {
+      const batches = [];
+      const smallItems = [];
+
+      sourceItems.forEach(item => {
+        if (item.type === 'pdf' || item.type === 'audio') {
+          // PDF nhiều trang & Audio tách riêng để xử lý song song tối ưu
+          batches.push([item]);
+        } else if (item.text) {
+          const splitParts = chunkLargeText(item);
+          if (splitParts.length > 1) {
+            splitParts.forEach(p => batches.push([p]));
+          } else {
+            smallItems.push(splitParts[0]);
+          }
+        } else {
+          smallItems.push(item);
+        }
+      });
+
+      if (pastedText) {
+        const pastedParts = chunkLargeText({
+          id: 'pasted_text',
+          type: 'txt',
+          name: 'Văn bản dán nhanh',
+          mimeType: 'text/plain',
+          text: pastedText,
+        });
+        pastedParts.forEach(p => {
+          if (pastedParts.length > 1) batches.push([p]);
+          else smallItems.push(p);
+        });
+      }
+
+      // Gom tối đa 3 nguồn nhỏ vào 1 lô để tối ưu tốc độ mà vẫn đảm bảo độ chính xác
+      const SMALL_BATCH_SIZE = 3;
+      for (let i = 0; i < smallItems.length; i += SMALL_BATCH_SIZE) {
+        batches.push(smallItems.slice(i, i + SMALL_BATCH_SIZE));
+      }
+
+      return batches;
+    }
+
+    function buildInteractionInputFromBatch(batchItems) {
+      const input = [
+        { type: 'text', text: 'Trích xuất toàn bộ danh sách khách hàng từ các nguồn dữ liệu sau và trả về mảng JSON theo đúng schema.' }
+      ];
+
+      batchItems.forEach((item, idx) => {
+        if (item.base64) {
+          input.push({ type: 'text', text: `\n--- NGUỒN #${idx + 1}: ${item.name} ---` });
+          const blockType = item.type === 'pdf' ? 'document' : (item.type === 'audio' ? 'audio' : 'image');
+          input.push({
+            type: blockType,
+            data: item.base64,
+            mime_type: item.mimeType,
+          });
+        } else if (item.text) {
+          input.push({
+            type: 'text',
+            text: `\n--- NGUỒN #${idx + 1}: ${item.name} ---\n${item.text}`
+          });
+        }
+      });
+
+      return input;
+    }
+
+    async function runAIExtraction() {
+      if (state.isExtracting) return;
+
+      const apiKey = (el.apiKeyInput.value || state.apiKey || '').trim();
+      if (!apiKey) {
+        showToast('Vui lòng nhập Gemini API Key ở cuối trang trước khi phân tích.', 'warning');
+        el.apiKeyInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        setTimeout(() => el.apiKeyInput.focus(), 350);
+        return;
+      }
+
+      const pastedText = el.pasteTextInput.value.trim();
+      if (state.sourceItems.length === 0 && !pastedText) {
+        showToast('Vui lòng tải lên ít nhất 1 file (PDF, Ảnh, Âm thanh, Word, Excel, PowerPoint, Outlook .msg, File nén ZIP/7z/RAR) hoặc dán văn bản/ảnh chụp màn hình.', 'warning');
+        return;
+      }
+
+      const batches = buildExtractionBatches(state.sourceItems, pastedText);
+      const { systemInstruction, responseFormat } = buildDynamicExtractionConfig();
+      const totalBatches = batches.length;
+      const maxConcurrency = Math.min(3, totalBatches);
+      const modeKey = (el.aiModeSelect && el.aiModeSelect.value) || state.aiMode || 'fast';
+      const candidateModels = [...(MODEL_PROFILES[modeKey] || MODEL_PROFILES.fast)];
+
+      const abortController = new AbortController();
+      state.extractionAbortController = abortController;
+
+      const startTime = performance.now();
+      let completedBatches = 0;
+      let totalExtracted = 0;
+      let pushedHistory = false;
+      const batchErrors = [];
+
+      const getElapsedSec = () => ((performance.now() - startTime) / 1000).toFixed(1);
+      const updateProgressText = () => {
+        const baseText = totalBatches > 1
+          ? `Đang xử lý ${completedBatches}/${totalBatches} lô (${maxConcurrency} luồng) — tìm thấy ${totalExtracted} khách`
+          : 'Đang phân tích dữ liệu bằng Gemini Interactions API';
+        el.progressStatus.textContent = `${baseText} (${getElapsedSec()}s)...`;
+      };
+
+      setExtractingState(true, '');
+      updateProgressText();
+      const timerId = setInterval(updateProgressText, 200);
+
+      try {
+        let nextBatchIdx = 0;
+
+        async function processBatch(batchItems, batchIndex) {
+          if (abortController.signal.aborted) return;
+
+          const payload = {
+            input: buildInteractionInputFromBatch(batchItems),
+            system_instruction: systemInstruction,
+            response_format: responseFormat,
+            store: false, // Không lưu dữ liệu hộ chiếu/PII lên server
+          };
+
+          const interaction = await callGeminiInteraction(apiKey, payload, {
+            models: candidateModels,
+            signal: abortController.signal,
+          });
+          const textOut = extractTextFromInteraction(interaction);
+
+          if (!textOut) {
+            throw new Error(`Lô #${batchIndex + 1} không trả về dữ liệu hợp lệ.`);
+          }
+
+          const extracted = parseJsonSafe(textOut, /\[[\s\S]*\]/);
+          if (Array.isArray(extracted) && extracted.length > 0) {
+            if (!pushedHistory) {
+              pushTableHistory();
+              pushedHistory = true;
+            }
+
+            const normalized = extracted.map(g => ({
+              fullName:  String(g.fullName || '').trim().toUpperCase(),
+              gender:    normalizeGender(g.gender),
+              dob:       normalizeDate(g.dob),
+              passport:  String(g.passport || '').trim().toUpperCase(),
+              dateIssue: normalizeDate(g.dateIssue),
+              visaValid: normalizeDate(g.visaValid),
+              national:  normalizeNational(g.national),
+              source:    String(g.source || batchItems[0]?.name || 'AI').trim(),
+            }));
+
+            // Cập nhật bảng ngay lập tức khi từng lô hoàn thành
+            state.guests = state.guests.concat(normalized);
+            totalExtracted += normalized.length;
+            renderGuestsTable();
+          }
+        }
+
+        async function worker() {
+          while (!abortController.signal.aborted) {
+            const currentIdx = nextBatchIdx++;
+            if (currentIdx >= totalBatches) break;
+
+            try {
+              await processBatch(batches[currentIdx], currentIdx);
+            } catch (err) {
+              if (err.name === 'AbortError') break;
+              console.error(`Lỗi lô #${currentIdx + 1}:`, err);
+              batchErrors.push(err.message);
+            } finally {
+              completedBatches++;
+              updateProgressText();
+            }
+          }
+        }
+
+        const workers = Array.from({ length: maxConcurrency }, () => worker());
+        await Promise.all(workers);
+
+        const totalSec = getElapsedSec();
+        if (abortController.signal.aborted) {
+          showToast(`Đã dừng trích xuất sau ${totalSec}s (đã giữ ${totalExtracted} khách vừa nhận).`, 'info');
+        } else if (totalExtracted > 0 && batchErrors.length === 0) {
+          showToast(`Trích xuất thành công ${totalExtracted} khách hàng trong ${totalSec}s! Vui lòng kiểm tra lại bảng trước khi xuất Excel.`, 'success');
+        } else if (totalExtracted > 0 && batchErrors.length > 0) {
+          showToast(`Đã trích xuất ${totalExtracted} khách (${totalSec}s), nhưng ${batchErrors.length}/${totalBatches} lô gặp lỗi: ${batchErrors[0]}`, 'warning');
+        } else if (batchErrors.length > 0) {
+          showToast(`Lỗi khi gọi Gemini AI (${totalSec}s): ${batchErrors[0]}`, 'error');
+        } else {
+          showToast(`Không tìm thấy thông tin khách hàng nào trong các nguồn đã chọn (${totalSec}s).`, 'warning');
+        }
+      } catch (err) {
+        if (err.name !== 'AbortError') {
+          console.error(err);
+          showToast('Lỗi khi gọi Gemini AI: ' + err.message, 'error');
+        }
+      } finally {
+        clearInterval(timerId);
+        state.extractionAbortController = null;
+        setExtractingState(false);
+      }
+    }
+
+    /**
+     * Gọi Gemini Interactions API (v1beta/interactions, Api-Revision: 2026-05-20)
+     * - Dùng v1beta để hỗ trợ đầy đủ multimodal input blocks (image, document, audio, text)
+     * - Tự động retry (exponential backoff) khi gặp 429/503
+     * - Tự động fallback model & thử bỏ header Api-Revision nếu trình duyệt/proxy chặn CORS preflight
+     */
+    async function callGeminiInteraction(apiKey, basePayload, options = {}) {
+      const candidateModels = [...(options.models || MODEL_PROFILES.balanced)];
+      const signal = options.signal;
+      let lastError = null;
+      let includeRevisionHeader = true;
+      let apiVersion = 'v1beta';
+
+      for (let mIdx = 0; mIdx < candidateModels.length; mIdx++) {
+        if (signal?.aborted) throw new DOMException('Aborted', 'AbortError');
+        const model = candidateModels[mIdx];
+
+        const bodyPayload = {
+          ...basePayload,
+          model: model.name,
+        };
+        if (model.thinkingLevel) {
+          bodyPayload.generation_config = {
+            ...(basePayload.generation_config || {}),
+            thinking_level: model.thinkingLevel,
+          };
+        }
+
+        let delay = 1000;
+        for (let attempt = 0; attempt < 4; attempt++) {
+          const url = `https://generativelanguage.googleapis.com/${apiVersion}/interactions?key=${encodeURIComponent(apiKey)}`;
+          const headers = { 'Content-Type': 'application/json' };
+          if (includeRevisionHeader) {
+            headers['Api-Revision'] = '2026-05-20';
+          }
+
+          let response;
+          try {
+            response = await fetch(url, {
+              method: 'POST',
+              headers,
+              body: JSON.stringify(bodyPayload),
+              signal,
+            });
+          } catch (netErr) {
+            if (netErr.name === 'AbortError') throw netErr;
+            // Nếu proxy/CORS preflight chặn custom header Api-Revision -> thử lại không kèm header đó
+            if (includeRevisionHeader) {
+              includeRevisionHeader = false;
+              continue;
+            }
+            throw netErr;
+          }
+
+          if (response.ok) {
+            return await response.json();
+          }
+
+          let errMsg = `HTTP ${response.status}`;
+          try {
+            const errBody = await response.json();
+            if (errBody?.error?.message) errMsg = errBody.error.message;
+          } catch (_) {}
+
+          lastError = new Error(errMsg);
+
+          if (response.status === 429 || response.status === 503) {
+            await new Promise((resolve, reject) => {
+              const t = setTimeout(resolve, delay);
+              if (signal) {
+                signal.addEventListener('abort', () => {
+                  clearTimeout(t);
+                  reject(new DOMException('Aborted', 'AbortError'));
+                }, { once: true });
+              }
+            });
+            delay *= 2;
+            continue;
+          }
+
+          // Nếu endpoint yêu cầu chuyển version (v1 -> v1beta) -> đổi ngay trước khi fallback model
+          if (apiVersion === 'v1' && (/available in v1beta|change your version to v1beta/i.test(errMsg) || (response.status === 404 && /interactions/i.test(errMsg)))) {
+            apiVersion = 'v1beta';
+            continue;
+          }
+
+          // Nếu model không khả dụng -> thử model kế tiếp hoặc model gợi ý
+          if (response.status === 404 || /model.*not found|no longer available|not supported for/i.test(errMsg)) {
+            const suggested = errMsg.match(/models\/([a-zA-Z0-9._-]+)/g);
+            if (suggested) {
+              suggested.forEach(s => {
+                const name = s.replace('models/', '');
+                if (name !== model.name && !candidateModels.some(cm => cm.name === name)) {
+                  candidateModels.splice(mIdx + 1, 0, { name, thinkingLevel: 'low' });
+                }
+              });
+            }
+            break;
+          }
+
+          throw lastError;
+        }
+      }
+
+      throw lastError || new Error('Không thể kết nối tới Gemini Interactions API.');
+    }
+
+    // =========================================================================
+    // NEW GEMINI API FEATURE: AI SMART AUDIT & STATEFUL MULTI-TURN ASSISTANT
+    // =========================================================================
+    function getCompactGuestTablePayload() {
+      return state.guests.map((g, idx) => ({
+        rowIndex: idx,
+        fullName: g.fullName || '',
+        gender: g.gender || '',
+        dob: g.dob || '',
+        passport: g.passport || '',
+        dateIssue: g.dateIssue || '',
+        visaValid: g.visaValid || '',
+        national: g.national || '',
+      }));
+    }
+
+    async function runAIAudit() {
+      if (state.isAssistantBusy) return;
+      if (state.guests.length === 0) {
+        showToast('Bảng hiện chưa có dữ liệu khách để rà soát.', 'warning');
+        return;
+      }
+
+      const apiKey = (el.apiKeyInput.value || state.apiKey || '').trim();
+      if (!apiKey) {
+        showToast('Vui lòng nhập Gemini API Key ở cuối trang trước khi rà soát.', 'warning');
+        el.apiKeyInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        return;
+      }
+
+      state.isAssistantBusy = true;
+      el.aiAuditBtn.disabled = true;
+      el.aiAuditBtn.innerHTML = '<i data-lucide="loader-2" class="w-3.5 h-3.5 animate-spin"></i> Đang rà soát...';
+      if (window.lucide) lucide.createIcons({ nodes: [el.aiAuditBtn] });
+
+      el.aiPanel.classList.remove('hidden');
+      el.aiAuditResults.classList.remove('hidden');
+      el.aiAuditResults.innerHTML = '<div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-violet-200 dark:border-violet-800/60 text-xs text-violet-700 dark:text-violet-300">Gemini 3.5 Flash-Lite đang kiểm tra logic ngày sinh, hạn hộ chiếu, danh xưng MR/MS, lỗi chính tả và đối chiếu National theo Database...</div>';
+
+      const todayStr = new Date().toLocaleDateString('vi-VN');
+      const hasCountryDb = state.countryDb.length > 0 && state.countryDbIndex?.validNationalSet;
+      const validNationalSet = state.countryDbIndex?.validNationalSet || null;
+      const countryDbPromptSection = hasCountryDb
+        ? `\n\nDATABASE QUỐC TỊCH CHUẨN (${state.countryDb.length} mục, định dạng "MÃ:GIÁ_TRỊ_NATIONAL_CHUẨN"):\n${state.countryDb.map(e => (e.code ? `${e.code}:${e.national}` : e.national)).join(' | ')}`
+        : '';
+
+      const nationalRule = hasCountryDb
+        ? `- national: BẮT BUỘC đối chiếu từng dòng với DATABASE QUỐC TỊCH CHUẨN ở cuối prompt. Nếu giá trị hiện tại bị trống, sai chính tả, viết bằng tiếng Việt, là tính từ quốc tịch (FILIPINO, KOREAN, BRITISH...), viết tắt/mã ISO (PHL, KOR, VNM, USA...) hoặc khác chuẩn DB (VD: "SOUTH KOREA" khi DB quy định "KOREA.S", "PHILIPPINES" khi DB quy định "PHILIPPINE"), hãy báo lỗi ở field "national" và đặt suggestedValue là ĐÚNG NGUYÊN VĂN giá trị National chuẩn trong DB (giữ nguyên dấu chấm/khoảng trắng của DB nếu có).`
+        : `- national: Kiểm tra lỗi chính tả, chữ tiếng Việt (như HÀN QUỐC, VIỆT NAM) hoặc mã viết tắt chưa chuẩn (như PHL, KOR) và đề xuất tên quốc gia tiếng Anh IN HOA chuẩn.`;
+
+      const systemInstruction = `Bạn là chuyên gia kiểm toán dữ liệu hộ chiếu & danh sách khách hàng (hôm nay là ${todayStr}).
+Hãy kiểm tra bảng JSON sau và chỉ báo cáo các lỗi/bất thường THỰC SỰ rõ ràng, ví dụ:
+- fullName còn dính danh xưng thừa (MR, MRS, MS, MISS, DR, CHD, INF) hoặc ký tự rác.
+- gender không hợp lệ (khác Male/Female) hoặc mâu thuẫn rõ ràng với danh xưng trước đó.
+- dob không hợp lệ, lớn hơn ngày hiện tại, hoặc người lớn/trẻ em bất thường.
+- dateIssue sau ngày hiện tại, trước dob, hoặc visaValid trước dateIssue / đã hết hạn.
+- passport chứa khoảng trắng, ký tự lạ, hoặc nghi ngờ lỗi định dạng rõ ràng.
+${nationalRule}
+Chỉ đề xuất suggestedValue khi có giá trị sửa chắc chắn; nếu chỉ là cảnh báo cho người dùng kiểm tra lại, đặt suggestedValue bằng chuỗi rỗng "". Không bịa thêm dữ liệu.`;
+
+      const auditSchema = {
+        type: 'object',
+        properties: {
+          summary: { type: 'string' },
+          issues: {
+            type: 'array',
+            items: {
+              type: 'object',
+              properties: {
+                rowIndex: { type: 'integer' },
+                field: { type: 'string', enum: ['fullName', 'gender', 'dob', 'passport', 'dateIssue', 'visaValid', 'national'] },
+                currentValue: { type: 'string' },
+                suggestedValue: { type: 'string' },
+                reason: { type: 'string' },
+                severity: { type: 'string', enum: ['error', 'warning', 'info'] },
+              },
+              required: ['rowIndex', 'field', 'currentValue', 'suggestedValue', 'reason', 'severity'],
+            },
+          },
+        },
+        required: ['summary', 'issues'],
+      };
+
+      try {
+        const interaction = await callGeminiInteraction(apiKey, {
+          input: [
+            { type: 'text', text: `Rà soát danh sách ${state.guests.length} khách sau:\n${JSON.stringify(getCompactGuestTablePayload())}${countryDbPromptSection}` }
+          ],
+          system_instruction: systemInstruction,
+          response_format: { type: 'text', mime_type: 'application/json', schema: auditSchema },
+          store: false,
+        }, {
+          models: [
+            { name: 'gemini-3.5-flash-lite', thinkingLevel: 'medium' },
+            { name: 'gemini-4-hydrogen',     thinkingLevel: 'medium' },
+          ],
+        });
+
+        const parsed = parseJsonSafe(extractTextFromInteraction(interaction), /\{[\s\S]*\}/);
+        const rawIssues = Array.isArray(parsed.issues) ? parsed.issues : [];
+        const issues = rawIssues
+          .filter(it => Number.isInteger(it.rowIndex) && it.rowIndex >= 0 && it.rowIndex < state.guests.length)
+          .map(it => {
+            if (it.field === 'national' && hasCountryDb && it.suggestedValue && !validNationalSet.has(it.suggestedValue)) {
+              const mapped = normalizeNational(it.suggestedValue);
+              return {
+                ...it,
+                suggestedValue: validNationalSet.has(mapped) ? mapped : it.suggestedValue,
+              };
+            }
+            return it;
+          });
+
+        // Kiểm tra bổ sung cục bộ 100% chính xác với Database Quốc tịch để không bỏ sót bất kỳ dòng lệch DB nào
+        if (hasCountryDb) {
+          const flaggedNationalRows = new Set(
+            issues.filter(it => it.field === 'national').map(it => it.rowIndex)
+          );
+          state.guests.forEach((guest, idx) => {
+            if (flaggedNationalRows.has(idx)) return;
+            const cur = String(guest.national || '');
+            if (!cur || !validNationalSet.has(cur)) {
+              const norm = normalizeNational(cur);
+              const suggested = (norm && validNationalSet.has(norm) && norm !== cur) ? norm : '';
+              issues.push({
+                rowIndex: idx,
+                field: 'national',
+                currentValue: cur,
+                suggestedValue: suggested,
+                reason: cur
+                  ? 'Giá trị National chưa khớp chính xác với Database Quốc tịch đã nạp.'
+                  : 'Thiếu thông tin National.',
+                severity: 'warning',
+              });
+            }
+          });
+          issues.sort((a, b) => a.rowIndex - b.rowIndex);
+        }
+
+        state.auditIssues = issues;
+
+        renderAuditResults(parsed.summary || '');
+        if (state.auditIssues.length > 0) {
+          showToast(`Phát hiện ${state.auditIssues.length} điểm cần lưu ý trên bảng.`, 'warning');
+        } else {
+          showToast('Tuyệt vời! Gemini AI không phát hiện lỗi logic nào trên bảng.', 'success');
+        }
+      } catch (err) {
+        console.error('Lỗi rà soát AI:', err);
+        el.aiAuditResults.innerHTML = `<div class="p-3 rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 text-xs text-rose-700 dark:text-rose-300">Không thể rà soát: ${escapeHtml(err.message)}</div>`;
+      } finally {
+        state.isAssistantBusy = false;
+        el.aiAuditBtn.disabled = false;
+        el.aiAuditBtn.innerHTML = '<i data-lucide="shield-alert" class="w-3.5 h-3.5"></i> Rà soát lỗi AI';
+        if (window.lucide) lucide.createIcons({ nodes: [el.aiAuditBtn] });
+      }
+    }
+
+    function renderAuditResults(summaryText = '') {
+      if (state.auditIssues.length === 0 && !summaryText) {
+        el.aiAuditResults.classList.add('hidden');
+        el.aiAuditResults.innerHTML = '';
+        return;
+      }
+
+      el.aiAuditResults.classList.remove('hidden');
+      const fixableCount = state.auditIssues.filter(i => i.suggestedValue && i.suggestedValue !== i.currentValue).length;
+
+      let html = `<div class="p-3 rounded-xl bg-white dark:bg-slate-900 border border-violet-200 dark:border-violet-800/60 space-y-2">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="text-xs font-semibold text-slate-800 dark:text-slate-100">
+            Kết quả rà soát AI: <span class="text-violet-600 dark:text-violet-400">${state.auditIssues.length} cảnh báo</span>
+            ${summaryText ? `<span class="font-normal text-slate-500 dark:text-slate-400 ml-1">— ${escapeHtml(summaryText)}</span>` : ''}
+          </div>
+          <div class="flex items-center gap-1.5">
+            ${fixableCount > 0 ? `<button id="apply-all-audit-btn" type="button" class="px-2.5 py-1 text-[11px] font-semibold bg-violet-600 hover:bg-violet-700 text-white rounded-lg transition">Áp dụng ${fixableCount} gợi ý sửa</button>` : ''}
+            <button id="dismiss-audit-btn" type="button" class="px-2 py-1 text-[11px] font-medium text-slate-500 hover:text-slate-700 dark:text-slate-400 dark:hover:text-slate-200 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition">Ẩn</button>
+          </div>
+        </div>`;
+
+      if (state.auditIssues.length > 0) {
+        html += '<div class="max-h-48 overflow-y-auto divide-y divide-slate-100 dark:divide-slate-800">';
+        state.auditIssues.forEach((issue, idx) => {
+          const sevBadge = issue.severity === 'error'
+            ? 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300'
+            : (issue.severity === 'warning' ? 'bg-amber-100 text-amber-700 dark:bg-amber-900/50 dark:text-amber-300' : 'bg-sky-100 text-sky-700 dark:bg-sky-900/50 dark:text-sky-300');
+          const canApply = issue.suggestedValue && issue.suggestedValue !== issue.currentValue;
+          html += `
+            <div class="py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div class="min-w-0 flex-1 space-y-0.5">
+                <div class="flex items-center gap-1.5 flex-wrap">
+                  <span class="px-1.5 py-0.5 rounded font-bold text-[10px] ${sevBadge}">Dòng ${issue.rowIndex + 1} · ${escapeHtml(issue.field)}</span>
+                  <span class="text-slate-600 dark:text-slate-300">${escapeHtml(issue.reason)}</span>
+                </div>
+                ${canApply ? `<div class="text-[11px] text-slate-500 dark:text-slate-400">
+                  <span class="line-through text-rose-500">${escapeHtml(issue.currentValue || '(trống)')}</span>
+                  <span class="mx-1">→</span>
+                  <span class="font-semibold text-emerald-600 dark:text-emerald-400">${escapeHtml(issue.suggestedValue)}</span>
+                </div>` : ''}
+              </div>
+              <div class="flex items-center gap-1 shrink-0">
+                ${canApply ? `<button type="button" data-audit-apply="${idx}" class="px-2 py-1 text-[11px] font-medium bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 hover:bg-emerald-100 rounded-lg border border-emerald-200 dark:border-emerald-800/60 transition">Áp dụng</button>` : ''}
+                <button type="button" data-audit-skip="${idx}" class="px-2 py-1 text-[11px] text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 rounded-lg transition">Bỏ qua</button>
+              </div>
+            </div>`;
+        });
+        html += '</div>';
+      }
+      html += '</div>';
+      el.aiAuditResults.innerHTML = html;
+
+      document.getElementById('dismiss-audit-btn')?.addEventListener('click', () => {
+        state.auditIssues = [];
+        renderAuditResults();
+      });
+
+      document.getElementById('apply-all-audit-btn')?.addEventListener('click', () => {
+        const fixable = state.auditIssues.filter(i => i.suggestedValue && i.suggestedValue !== i.currentValue);
+        if (fixable.length === 0) return;
+        applyTablePatches(fixable.map(i => ({ rowIndex: i.rowIndex, field: i.field, newValue: i.suggestedValue })));
+        state.auditIssues = state.auditIssues.filter(i => !i.suggestedValue || i.suggestedValue === i.currentValue);
+        renderAuditResults();
+      });
+
+      el.aiAuditResults.querySelectorAll('[data-audit-apply]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const i = parseInt(btn.getAttribute('data-audit-apply'), 10);
+          const issue = state.auditIssues[i];
+          if (issue) {
+            applyTablePatches([{ rowIndex: issue.rowIndex, field: issue.field, newValue: issue.suggestedValue }]);
+            state.auditIssues.splice(i, 1);
+            renderAuditResults();
+          }
+        });
+      });
+
+      el.aiAuditResults.querySelectorAll('[data-audit-skip]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const i = parseInt(btn.getAttribute('data-audit-skip'), 10);
+          state.auditIssues.splice(i, 1);
+          renderAuditResults();
+        });
+      });
+    }
+
+    function applyTablePatches(patches) {
+      if (!Array.isArray(patches) || patches.length === 0) return;
+      pushTableHistory();
+      let applied = 0;
+
+      patches.forEach(p => {
+        const row = state.guests[p.rowIndex];
+        if (!row || !(p.field in row)) return;
+        const rawNewVal = String(p.newValue ?? '');
+        let val = rawNewVal.trim();
+        if (p.field === 'fullName' || p.field === 'passport') val = val.toUpperCase();
+        else if (p.field === 'gender') val = normalizeGender(val);
+        else if (p.field === 'dob' || p.field === 'dateIssue' || p.field === 'visaValid') val = normalizeDate(val);
+        else if (p.field === 'national') {
+          const validSet = state.countryDbIndex?.validNationalSet;
+          val = (validSet && validSet.has(rawNewVal)) ? rawNewVal : normalizeNational(rawNewVal);
+        }
+
+        if (row[p.field] !== val) {
+          row[p.field] = val;
+          applied++;
+        }
+      });
+
+      renderGuestsTable();
+      showToast(
+        applied > 0 ? `Đã cập nhật ${applied} ô dữ liệu (bấm Hoàn tác nếu cần khôi phục).` : 'Dữ liệu các ô đã khớp sẵn.',
+        applied > 0 ? 'success' : 'info'
+      );
+    }
+
+    async function sendAIAssistantMessage() {
+      if (state.isAssistantBusy) return;
+      const prompt = el.aiChatInput.value.trim();
+      if (!prompt) return;
+
+      const apiKey = (el.apiKeyInput.value || state.apiKey || '').trim();
+      if (!apiKey) {
+        showToast('Vui lòng nhập Gemini API Key ở cuối trang trước.', 'warning');
+        return;
+      }
+      if (state.guests.length === 0) {
+        showToast('Bảng hiện chưa có khách hàng nào để Trợ lý AI xử lý.', 'warning');
+        return;
+      }
+
+      el.aiChatInput.value = '';
+      state.isAssistantBusy = true;
+      el.aiChatSendBtn.disabled = true;
+
+      state.assistantHistory.push({ role: 'user', text: prompt });
+      renderAssistantHistory();
+
+      const todayStr = new Date().toLocaleDateString('vi-VN');
+      const systemInstruction = `Bạn là Trợ lý AI quản lý danh sách khách hàng (hôm nay là ${todayStr}).
+Trả lời bằng tiếng Việt ngắn gọn, rõ ràng theo đúng schema JSON:
+- reply: câu trả lời/thống kê/giải thích cho người dùng.
+- highlightRows: danh sách các rowIndex (0-based) cần đánh dấu nổi bật trên bảng nếu người dùng hỏi tìm/lọc khách (nếu không cần đánh dấu, trả về mảng rỗng []).
+- patches: danh sách các chỉnh sửa từng ô { rowIndex, field, newValue } nếu người dùng yêu cầu sửa/chuẩn hóa dữ liệu trên bảng (nếu chỉ hỏi đáp/thống kê, trả về mảng rỗng []).`;
+
+      const assistantSchema = {
+        type: 'object',
+        properties: {
+          reply: { type: 'string' },
+          highlightRows: { type: 'array', items: { type: 'integer' } },
+          patches: {
+            type: 'array',
+            items: {
+              type: 'object',
+              properties: {
+                rowIndex: { type: 'integer' },
+                field: { type: 'string', enum: ['fullName', 'gender', 'dob', 'passport', 'dateIssue', 'visaValid', 'national'] },
+                newValue: { type: 'string' },
+              },
+              required: ['rowIndex', 'field', 'newValue'],
+            },
+          },
+        },
+        required: ['reply', 'highlightRows', 'patches'],
+      };
+
+      try {
+        // Kèm bảng hiện tại trong lượt đầu hoặc khi bảng có thể đã thay đổi; giữ previous_interaction_id cho ngữ cảnh đa lượt
+        const inputText = state.assistantInteractionId
+          ? `Yêu cầu tiếp theo: ${prompt}\n(Bảng hiện tại gồm ${state.guests.length} khách: ${JSON.stringify(getCompactGuestTablePayload())})`
+          : `Dữ liệu bảng khách hiện tại (${state.guests.length} dòng):\n${JSON.stringify(getCompactGuestTablePayload())}\n\nYêu cầu: ${prompt}`;
+
+        const payload = {
+          input: [{ type: 'text', text: inputText }],
+          system_instruction: systemInstruction,
+          response_format: { type: 'text', mime_type: 'application/json', schema: assistantSchema },
+          store: true, // Bật lưu trạng thái interaction cho chuỗi hội thoại multi-turn
+        };
+        if (state.assistantInteractionId) {
+          payload.previous_interaction_id = state.assistantInteractionId;
+        }
+
+        const interaction = await callGeminiInteraction(apiKey, payload, {
+          models: [
+            { name: 'gemini-3.5-flash-lite', thinkingLevel: 'low' },
+            { name: 'gemini-4-hydrogen',     thinkingLevel: 'low' },
+          ],
+        });
+
+        if (interaction && interaction.id) {
+          state.assistantInteractionId = interaction.id;
+        }
+
+        const parsed = parseJsonSafe(extractTextFromInteraction(interaction), /\{[\s\S]*\}/);
+        const patches = Array.isArray(parsed.patches)
+          ? parsed.patches.filter(p => Number.isInteger(p.rowIndex) && p.rowIndex >= 0 && p.rowIndex < state.guests.length)
+          : [];
+        const highlights = Array.isArray(parsed.highlightRows)
+          ? parsed.highlightRows.filter(i => Number.isInteger(i) && i >= 0 && i < state.guests.length)
+          : [];
+
+        if (highlights.length > 0) {
+          state.highlightedRows = new Set(highlights);
+          el.aiClearHighlightBtn.classList.remove('hidden');
+          renderGuestsTable();
+        }
+
+        state.assistantHistory.push({
+          role: 'assistant',
+          text: parsed.reply || 'Đã xử lý xong.',
+          patches,
+          highlightRows: highlights,
+        });
+        renderAssistantHistory();
+        updateAssistantSessionUI();
+      } catch (err) {
+        console.error('Lỗi Trợ lý AI:', err);
+        state.assistantHistory.push({
+          role: 'assistant',
+          text: `Lỗi khi gọi Gemini Interactions API: ${err.message}`,
+        });
+        renderAssistantHistory();
+      } finally {
+        state.isAssistantBusy = false;
+        el.aiChatSendBtn.disabled = false;
+      }
+    }
+
+    function updateAssistantSessionUI() {
+      const hasSession = Boolean(state.assistantInteractionId);
+      el.aiSessionBadge.classList.toggle('hidden', !hasSession);
+      el.aiResetChatBtn.classList.toggle('hidden', !hasSession && state.assistantHistory.length === 0);
+    }
+
+    function renderAssistantHistory() {
+      if (state.assistantHistory.length === 0) {
+        el.aiChatHistory.classList.add('hidden');
+        el.aiChatHistory.innerHTML = '';
+        return;
+      }
+
+      el.aiChatHistory.classList.remove('hidden');
+      el.aiChatHistory.innerHTML = '';
+
+      state.assistantHistory.forEach((msg, idx) => {
+        const wrapper = document.createElement('div');
+        wrapper.className = msg.role === 'user' ? 'flex justify-end' : 'flex justify-start';
+
+        const bubble = document.createElement('div');
+        bubble.className = msg.role === 'user'
+          ? 'max-w-[85%] px-3 py-2 rounded-xl bg-indigo-600 text-white whitespace-pre-wrap'
+          : 'max-w-[92%] px-3 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-100 space-y-2 whitespace-pre-wrap';
+
+        const textNode = document.createElement('div');
+        textNode.textContent = msg.text;
+        bubble.appendChild(textNode);
+
+        if (msg.role === 'assistant' && msg.patches && msg.patches.length > 0) {
+          const actionRow = document.createElement('div');
+          actionRow.className = 'pt-1 flex items-center gap-2';
+          const applyBtn = document.createElement('button');
+          applyBtn.type = 'button';
+          applyBtn.className = 'px-2.5 py-1 text-[11px] font-semibold bg-emerald-600 hover:bg-emerald-700 text-white rounded-lg transition';
+          applyBtn.textContent = msg.applied ? `Đã áp dụng ${msg.patches.length} thay đổi` : `Áp dụng ${msg.patches.length} thay đổi vào bảng`;
+          applyBtn.disabled = Boolean(msg.applied);
+          applyBtn.addEventListener('click', () => {
+            applyTablePatches(msg.patches);
+            state.assistantHistory[idx].applied = true;
+            renderAssistantHistory();
+          });
+          actionRow.appendChild(applyBtn);
+          bubble.appendChild(actionRow);
+        }
+
+        wrapper.appendChild(bubble);
+        el.aiChatHistory.appendChild(wrapper);
+      });
+
+      el.aiChatHistory.scrollTop = el.aiChatHistory.scrollHeight;
+    }
+
+    function normalizeGender(val) {
+      const s = String(val || '').trim().toLowerCase();
+      if (!s) return '';
+      if (s === 'm' || s === 'male' || s === 'nam' || s === 'mr') return 'Male';
+      if (s === 'f' || s === 'female' || s === 'nữ' || s === 'nu' || s === 'ms' || s === 'mrs') return 'Female';
+      return String(val).trim();
+    }
+
+    function normalizeDate(val) {
+      const s = String(val || '').trim();
+      if (!s || s === '-' || s === '—' || s.toLowerCase() === 'n/a') return '';
+      // Nếu dạng YYYY-MM-DD hoặc YYYY/MM/DD -> chuyển sang dd/MM/yyyy
+      const iso = s.match(/^(\d{4})[-\/.](\d{1,2})[-\/.](\d{1,2})$/);
+      if (iso) {
+        return `${iso[3].padStart(2, '0')}/${iso[2].padStart(2, '0')}/${iso[1]}`;
+      }
+      // Nếu dạng dd-MM-yyyy hoặc dd.MM.yyyy -> chuẩn hóa thành dd/MM/yyyy
+      const dmy = s.match(/^(\d{1,2})[-\/.](\d{1,2})[-\/.](\d{4})$/);
+      if (dmy) {
+        return `${dmy[1].padStart(2, '0')}/${dmy[2].padStart(2, '0')}/${dmy[3]}`;
+      }
+      return s;
+    }
+
+    function setExtractingState(active, statusText = '') {
+      state.isExtracting = active;
+      el.extractBtn.disabled = active;
+      if (active) {
+        el.extractBtnText.textContent = 'Đang xử lý...';
+        el.progressStatus.textContent = statusText;
+        el.progressBox.classList.remove('hidden');
+      } else {
+        el.extractBtnText.textContent = 'Phân tích & Tổng hợp bằng AI';
+        el.progressBox.classList.add('hidden');
+      }
+    }
+
+    // =========================================================================
+    // STEP 3: INTERACTIVE REVIEW TABLE (OPTIMIZED: NO FOCUS LOSS, UNDO, SEARCH)
+    // =========================================================================
+    function pushTableHistory() {
+      const snapshot = state.guests.map(g => ({ ...g }));
+      state.historyStack.push(snapshot);
+      if (state.historyStack.length > 15) state.historyStack.shift();
+      el.undoTableBtn.classList.toggle('hidden', state.historyStack.length === 0);
+    }
+
+    function undoTableChange() {
+      if (state.historyStack.length === 0) return;
+      state.guests = state.historyStack.pop();
+      el.undoTableBtn.classList.toggle('hidden', state.historyStack.length === 0);
+      renderGuestsTable();
+      showToast('Đã hoàn tác thao tác bảng trước đó.', 'info');
+    }
+
+    function smartDeduplicateGuests() {
+      if (state.guests.length === 0) return;
+      pushTableHistory();
+
+      const passportIdxMap = new Map();
+      const nameDobIdxMap = new Map();
+      const merged = [];
+      const mergeFields = ['fullName', 'gender', 'dob', 'passport', 'dateIssue', 'visaValid', 'national'];
+
+      function mergeInto(target, incoming) {
+        mergeFields.forEach(k => {
+          if (!String(target[k] || '').trim() && String(incoming[k] || '').trim()) {
+            target[k] = incoming[k];
+          }
+        });
+        if (incoming.source && !String(target.source || '').includes(incoming.source)) {
+          target.source = target.source ? `${target.source}, ${incoming.source}` : incoming.source;
+        }
+      }
+
+      state.guests.forEach(g => {
+        const pp = String(g.passport || '').trim().toUpperCase();
+        const fn = String(g.fullName || '').trim().toUpperCase();
+        const dob = String(g.dob || '').trim();
+        const ndKey = (fn && dob) ? `${fn}|${dob}` : '';
+
+        let existingIdx = pp && passportIdxMap.has(pp) ? passportIdxMap.get(pp) : undefined;
+        if (existingIdx === undefined && ndKey && nameDobIdxMap.has(ndKey)) {
+          existingIdx = nameDobIdxMap.get(ndKey);
+        }
+
+        if (existingIdx !== undefined) {
+          mergeInto(merged[existingIdx], g);
+          const kept = merged[existingIdx];
+          const kPp = String(kept.passport || '').trim().toUpperCase();
+          const kFn = String(kept.fullName || '').trim().toUpperCase();
+          const kDob = String(kept.dob || '').trim();
+          if (kPp && !passportIdxMap.has(kPp)) passportIdxMap.set(kPp, existingIdx);
+          if (kFn && kDob && !nameDobIdxMap.has(`${kFn}|${kDob}`)) nameDobIdxMap.set(`${kFn}|${kDob}`, existingIdx);
+        } else {
+          const newIdx = merged.length;
+          merged.push({ ...g });
+          if (pp) passportIdxMap.set(pp, newIdx);
+          if (ndKey) nameDobIdxMap.set(ndKey, newIdx);
+        }
+      });
+
+      const removed = state.guests.length - merged.length;
+      state.guests = merged;
+      state.highlightedRows.clear();
+      el.aiClearHighlightBtn.classList.add('hidden');
+      if (state.auditIssues.length > 0) {
+        state.auditIssues = [];
+        renderAuditResults();
+      }
+      renderGuestsTable();
+
+      if (removed > 0) {
+        showToast(`Đã gộp thông tin bổ sung và xóa ${removed} dòng trùng lặp.`, 'success');
+      } else {
+        showToast('Không còn dòng khách trùng lặp nào.', 'info');
+      }
+    }
+
+    function findDuplicateIndices() {
+      const passportMap = new Map();
+      const nameDobMap = new Map();
+      const dupSet = new Set();
+
+      state.guests.forEach((g, idx) => {
+        const pp = String(g.passport || '').trim().toUpperCase();
+        const fn = String(g.fullName || '').trim().toUpperCase();
+        const dob = String(g.dob || '').trim();
+
+        if (pp) {
+          if (passportMap.has(pp)) {
+            dupSet.add(passportMap.get(pp));
+            dupSet.add(idx);
+          } else {
+            passportMap.set(pp, idx);
+          }
+        }
+
+        if (fn && dob) {
+          const key = `${fn}|${dob}`;
+          if (nameDobMap.has(key)) {
+            dupSet.add(nameDobMap.get(key));
+            dupSet.add(idx);
+          } else {
+            nameDobMap.set(key, idx);
+          }
+        }
+      });
+
+      return dupSet;
+    }
+
+    function getRowVisualClass(isDup, isHighlighted) {
+      if (isHighlighted) return 'bg-indigo-50/90 dark:bg-indigo-950/40 ring-1 ring-inset ring-indigo-300 dark:ring-indigo-700 transition';
+      if (isDup) return 'bg-amber-50/80 dark:bg-amber-950/30 hover:bg-amber-100/70 dark:hover:bg-amber-900/40 transition';
+      return 'hover:bg-indigo-50/40 dark:hover:bg-slate-800/60 transition';
+    }
+
+    function refreshDuplicateAndHighlightUI() {
+      const dupIndices = findDuplicateIndices();
+      if (dupIndices.size > 0) {
+        el.duplicateCountBadge.textContent = `${dupIndices.size} dòng trùng`;
+        el.duplicateCountBadge.classList.remove('hidden');
+        el.dedupeBtn.classList.remove('hidden');
+      } else {
+        el.duplicateCountBadge.classList.add('hidden');
+        el.dedupeBtn.classList.add('hidden');
+      }
+
+      // Cập nhật lớp CSS từng dòng tại chỗ để không làm mất focus ô đang nhập
+      el.guestsTableBody.querySelectorAll('tr[data-guest-idx]').forEach(tr => {
+        const idx = parseInt(tr.getAttribute('data-guest-idx'), 10);
+        const isDup = dupIndices.has(idx);
+        const isHighlighted = state.highlightedRows.has(idx);
+        tr.className = getRowVisualClass(isDup, isHighlighted);
+        const sttCell = tr.firstElementChild;
+        if (sttCell) {
+          sttCell.innerHTML = isDup
+            ? `<span>${idx + 1}</span><span class="block text-[10px] font-bold text-amber-600 dark:text-amber-400">Trùng</span>`
+            : (isHighlighted
+              ? `<span>${idx + 1}</span><span class="block text-[10px] font-bold text-indigo-600 dark:text-indigo-400">AI</span>`
+              : String(idx + 1));
+        }
+      });
+    }
+
+    function renderGuestsTable() {
+      const query = state.tableSearchQuery;
+      const visibleEntries = [];
+      state.guests.forEach((guest, idx) => {
+        if (!query) {
+          visibleEntries.push({ guest, idx });
+        } else {
+          const hay = `${guest.fullName} ${guest.passport} ${guest.national} ${guest.dob} ${guest.source}`.toLowerCase();
+          if (hay.includes(query)) visibleEntries.push({ guest, idx });
+        }
+      });
+
+      el.guestCountBadge.textContent = query
+        ? `${visibleEntries.length}/${state.guests.length} khách`
+        : `${state.guests.length} khách`;
+      el.exportExcelBtn.disabled = state.guests.length === 0;
+      el.aiAuditBtn.disabled = state.guests.length === 0 || state.isAssistantBusy;
+      el.undoTableBtn.classList.toggle('hidden', state.historyStack.length === 0);
+      el.guestsTableBody.innerHTML = '';
+
+      const dupIndices = findDuplicateIndices();
+      if (dupIndices.size > 0) {
+        el.duplicateCountBadge.textContent = `${dupIndices.size} dòng trùng`;
+        el.duplicateCountBadge.classList.remove('hidden');
+        el.dedupeBtn.classList.remove('hidden');
+      } else {
+        el.duplicateCountBadge.classList.add('hidden');
+        el.dedupeBtn.classList.add('hidden');
+      }
+
+      if (state.guests.length === 0) {
+        el.guestsTableBody.innerHTML = `
+          <tr>
+            <td colspan="10" class="py-12 px-4 text-center text-slate-400 dark:text-slate-500">
+              <div class="flex flex-col items-center justify-center gap-2">
+                <i data-lucide="table-2" class="w-8 h-8 opacity-40"></i>
+                <p class="text-sm font-medium text-slate-500 dark:text-slate-400">Chưa có dữ liệu khách hàng</p>
+                <p class="text-xs">Tải file nguồn ở Bước 2 rồi nhấn <strong>"Phân tích & Tổng hợp bằng AI"</strong>, hoặc bấm <strong>"Thêm dòng"</strong> để nhập tay.</p>
+              </div>
+            </td>
+          </tr>
+        `;
+        if (window.lucide) lucide.createIcons({ nodes: [el.guestsTableBody] });
+        return;
+      }
+
+      if (visibleEntries.length === 0) {
+        el.guestsTableBody.innerHTML = `
+          <tr>
+            <td colspan="10" class="py-10 px-4 text-center text-slate-400 dark:text-slate-500 text-xs">
+              Không tìm thấy khách hàng nào khớp với từ khóa "<strong>${escapeHtml(query)}</strong>".
+            </td>
+          </tr>
+        `;
+        return;
+      }
+
+      const fragment = document.createDocumentFragment();
+      const editableCols = [
+        { key: 'fullName',  placeholder: 'NGUYEN VAN A' },
+        { key: 'gender',    type: 'select', options: ['', 'Male', 'Female'] },
+        { key: 'dob',       placeholder: 'dd/MM/yyyy' },
+        { key: 'passport',  placeholder: 'Số hộ chiếu' },
+        { key: 'dateIssue', placeholder: 'dd/MM/yyyy' },
+        { key: 'visaValid', placeholder: 'dd/MM/yyyy' },
+        { key: 'national',  placeholder: 'PHILIPPINE' },
+      ];
+
+      visibleEntries.forEach(({ guest, idx }) => {
+        const isDup = dupIndices.has(idx);
+        const isHighlighted = state.highlightedRows.has(idx);
+        const tr = document.createElement('tr');
+        tr.setAttribute('data-guest-idx', String(idx));
+        tr.className = getRowVisualClass(isDup, isHighlighted);
+
+        // STT
+        const tdStt = document.createElement('td');
+        tdStt.className = 'py-2 px-3 text-center font-semibold text-slate-500 dark:text-slate-400';
+        tdStt.innerHTML = isDup
+          ? `<span>${idx + 1}</span><span class="block text-[10px] font-bold text-amber-600 dark:text-amber-400">Trùng</span>`
+          : (isHighlighted
+            ? `<span>${idx + 1}</span><span class="block text-[10px] font-bold text-indigo-600 dark:text-indigo-400">AI</span>`
+            : String(idx + 1));
+        tr.appendChild(tdStt);
+
+        // 7 Editable Fields
+        editableCols.forEach(col => {
+          const td = document.createElement('td');
+          td.className = 'py-1.5 px-2';
+
+          if (col.type === 'select') {
+            const sel = document.createElement('select');
+            sel.className = 'w-full bg-transparent hover:bg-white dark:hover:bg-slate-800 focus:bg-white dark:focus:bg-slate-800 border border-transparent hover:border-slate-200 dark:hover:border-slate-700 focus:border-indigo-500 rounded-lg px-2 py-1 text-xs sm:text-sm text-slate-800 dark:text-slate-100 focus:outline-none transition';
+            col.options.forEach(optVal => {
+              const opt = document.createElement('option');
+              opt.value = optVal;
+              opt.textContent = optVal || '--';
+              opt.className = 'bg-white dark:bg-slate-800 text-slate-800 dark:text-slate-100';
+              if ((guest[col.key] || '') === optVal) opt.selected = true;
+              sel.appendChild(opt);
+            });
+            sel.addEventListener('change', () => {
+              state.guests[idx][col.key] = sel.value;
+            });
+            td.appendChild(sel);
+          } else {
+            const inp = document.createElement('input');
+            inp.type = 'text';
+            inp.value = guest[col.key] || '';
+            inp.placeholder = col.placeholder || '';
+            inp.className = 'w-full bg-transparent hover:bg-white dark:hover:bg-slate-800 focus:bg-white dark:focus:bg-slate-800 border border-transparent hover:border-slate-200 dark:hover:border-slate-700 focus:border-indigo-500 rounded-lg px-2 py-1 text-xs sm:text-sm text-slate-800 dark:text-slate-100 placeholder-slate-300 dark:placeholder-slate-600 focus:outline-none transition';
+            inp.addEventListener('input', () => {
+              state.guests[idx][col.key] = inp.value;
+            });
+            inp.addEventListener('blur', () => {
+              let val = inp.value;
+              if (col.key === 'national') val = normalizeNational(val);
+              else if (col.key === 'dob' || col.key === 'dateIssue' || col.key === 'visaValid') val = normalizeDate(val);
+              else if (col.key === 'fullName' || col.key === 'passport') val = String(val || '').trim().toUpperCase();
+
+              if (val !== inp.value) {
+                inp.value = val;
+                state.guests[idx][col.key] = val;
+              }
+              if (col.key === 'fullName' || col.key === 'dob' || col.key === 'passport') {
+                refreshDuplicateAndHighlightUI();
+              }
+            });
+            td.appendChild(inp);
+          }
+          tr.appendChild(td);
+        });
+
+        // Source (Read-only reference)
+        const tdSrc = document.createElement('td');
+        tdSrc.className = 'py-2 px-3 text-xs text-slate-400 dark:text-slate-500 truncate max-w-[140px]';
+        tdSrc.title = guest.source || '';
+        tdSrc.textContent = guest.source || '—';
+        tr.appendChild(tdSrc);
+
+        // Delete button
+        const tdDel = document.createElement('td');
+        tdDel.className = 'py-2 px-2 text-center';
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.title = 'Xóa dòng này';
+        delBtn.className = 'p-1.5 rounded-lg text-slate-400 hover:text-rose-600 dark:hover:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/50 transition';
+        delBtn.innerHTML = '<i data-lucide="x" class="w-4 h-4"></i>';
+        delBtn.addEventListener('click', () => {
+          pushTableHistory();
+          state.guests.splice(idx, 1);
+          state.highlightedRows.clear();
+          el.aiClearHighlightBtn.classList.add('hidden');
+          if (state.auditIssues.length > 0) {
+            state.auditIssues = [];
+            renderAuditResults();
+          }
+          renderGuestsTable();
+        });
+        tdDel.appendChild(delBtn);
+        tr.appendChild(tdDel);
+
+        fragment.appendChild(tr);
+      });
+
+      el.guestsTableBody.appendChild(fragment);
+      if (window.lucide) lucide.createIcons({ nodes: [el.guestsTableBody] });
+    }
+
+    // =========================================================================
+    // EXPORT EXCEL (PRESERVE 100% ORIGINAL OOXML TEMPLATE USING JSZIP)
+    // =========================================================================
+    let lastExportObjectUrl = null;
+
+    async function exportToExcel() {
+      if (state.guests.length === 0) {
+        showToast('Chưa có dữ liệu khách để xuất file Excel.', 'warning');
+        return;
+      }
+
+      try {
+        let outBlob;
+        let outFilename;
+
+        if (state.templateArrayBuffer && state.selectedSheetName) {
+          outBlob = await exportWithOriginalXlsxXml();
+          const baseName = state.templateFile.name.replace(/\.xlsx$/i, '');
+          outFilename = `${baseName}_Updated.xlsx`;
+        } else {
+          outBlob = await exportFreshExcelWithExcelJS();
+          const today = new Date().toISOString().slice(0, 10).replace(/-/g, '');
+          outFilename = `GuestList_TongHop_${today}.xlsx`;
+        }
+
+        // Nếu chạy ở ngữ cảnh bảo mật (http://localhost / https://) và trình duyệt hỗ trợ, cho phép chọn nơi lưu trực tiếp
+        if (window.isSecureContext && typeof window.showSaveFilePicker === 'function') {
+          try {
+            const handle = await window.showSaveFilePicker({
+              suggestedName: outFilename,
+              types: [{
+                description: 'Excel Workbook (.xlsx)',
+                accept: { 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet': ['.xlsx'] },
+              }],
+            });
+            const writable = await handle.createWritable();
+            await writable.write(outBlob);
+            await writable.close();
+            showToast(`Đã lưu file "${handle.name || outFilename}" thành công!`, 'success');
+            return;
+          } catch (pickerErr) {
+            if (pickerErr && pickerErr.name === 'AbortError') {
+              return; // Người dùng bấm hủy hộp thoại lưu
+            }
+            // Nếu API bị chặn bởi chính sách trình duyệt -> rơi xuống phương thức tải truyền thống bên dưới
+          }
+        }
+
+        if (lastExportObjectUrl) {
+          URL.revokeObjectURL(lastExportObjectUrl);
+          lastExportObjectUrl = null;
+        }
+
+        const url = URL.createObjectURL(outBlob);
+        lastExportObjectUrl = url;
+
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = outFilename;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+
+        // Giữ URL đủ lâu (60s) để tránh trình duyệt/SmartScreen bị ngắt khi đang quét & ghi file từ file://
+        setTimeout(() => {
+          if (lastExportObjectUrl === url) {
+            URL.revokeObjectURL(url);
+            lastExportObjectUrl = null;
+          }
+        }, 60000);
+
+        showToast(`Đã xuất file "${outFilename}" thành công!`, 'success');
+      } catch (err) {
+        console.error('Lỗi xuất Excel:', err);
+        showToast('Lỗi khi xuất file Excel: ' + err.message, 'error');
+      }
+    }
+
+    /**
+     * Ghi trực tiếp vào sheet XML & sharedStrings.xml gốc của file mẫu bằng JSZip
+     * giúp bảo toàn 100% định dạng, dropdown, Data Validation và không bị Excel cảnh báo lỗi nội dung.
+     */
+    async function exportWithOriginalXlsxXml() {
+      const zip = await JSZip.loadAsync(state.templateArrayBuffer.slice(0));
+      const parser = new DOMParser();
+      const serializer = new XMLSerializer();
+
+      // 1. Tìm đúng đường dẫn XML của sheet đã chọn qua workbook.xml & workbook.xml.rels
+      const wbXmlStr = await zip.file('xl/workbook.xml').async('string');
+      const wbDoc = parser.parseFromString(wbXmlStr, 'application/xml');
+      const relsXmlStr = await zip.file('xl/_rels/workbook.xml.rels').async('string');
+      const relsDoc = parser.parseFromString(relsXmlStr, 'application/xml');
+
+      const sheets = Array.from(wbDoc.getElementsByTagName('sheet'));
+      const targetSheetEl = sheets.find(s => s.getAttribute('name') === state.selectedSheetName) || sheets[0];
+      const rId = targetSheetEl.getAttribute('r:id') || targetSheetEl.getAttributeNS('http://schemas.openxmlformats.org/officeDocument/2006/relationships', 'id');
+
+      const rels = Array.from(relsDoc.getElementsByTagName('Relationship'));
+      const targetRel = rels.find(r => r.getAttribute('Id') === rId);
+      if (!targetRel) throw new Error('Không tìm thấy liên kết sheet trong file Excel mẫu.');
+
+      let targetPath = targetRel.getAttribute('Target').replace(/^\/+/, '');
+      if (!targetPath.startsWith('xl/')) {
+        targetPath = 'xl/' + targetPath;
+      }
+
+      const sheetFile = zip.file(targetPath);
+      if (!sheetFile) throw new Error(`Không tìm thấy tệp "${targetPath}" bên trong file mẫu.`);
+
+      const sheetXmlStr = await sheetFile.async('string');
+      const sheetDoc = parser.parseFromString(sheetXmlStr, 'application/xml');
+      const ns = sheetDoc.documentElement.namespaceURI || 'http://schemas.openxmlformats.org/spreadsheetml/2006/main';
+      const sheetData = sheetDoc.getElementsByTagName('sheetData')[0];
+      if (!sheetData) throw new Error('Cấu trúc sheetData không hợp lệ.');
+
+      // 2. Nạp sharedStrings.xml nếu có (để ghi chuỗi theo chuẩn Excel gốc)
+      let sstDoc = null;
+      let sstRoot = null;
+      let sstList = [];
+      let sstMap = new Map();
+      const sstFile = zip.file('xl/sharedStrings.xml');
+
+      if (sstFile) {
+        const sstXmlStr = await sstFile.async('string');
+        sstDoc = parser.parseFromString(sstXmlStr, 'application/xml');
+        sstRoot = sstDoc.documentElement;
+        const siNodes = Array.from(sstRoot.getElementsByTagName('si'));
+        siNodes.forEach((si, i) => {
+          const text = Array.from(si.getElementsByTagName('t')).map(t => t.textContent || '').join('');
+          sstList.push(text);
+          if (!sstMap.has(text)) sstMap.set(text, i);
+        });
+      }
+
+      function getOrAddSharedString(str) {
+        if (sstMap.has(str)) return sstMap.get(str);
+        const idx = sstList.length;
+        sstList.push(str);
+        sstMap.set(str, idx);
+        const sstNs = sstRoot.namespaceURI || ns;
+        const si = sstDoc.createElementNS(sstNs, 'si');
+        const t = sstDoc.createElementNS(sstNs, 't');
+        if (/^\s|\s$/.test(str)) {
+          t.setAttribute('xml:space', 'preserve');
+        }
+        t.textContent = str;
+        si.appendChild(t);
+        sstRoot.appendChild(si);
+        return idx;
+      }
+
+      // 3. Lập chỉ mục các dòng hiện có trong sheetData
+      const existingRowsMap = new Map();
+      let maxExistingRowNum = state.startRowIndex;
+      Array.from(sheetData.getElementsByTagName('row')).forEach(rEl => {
+        const rNum = parseInt(rEl.getAttribute('r'), 10);
+        if (!isNaN(rNum)) {
+          existingRowsMap.set(rNum, rEl);
+          if (rNum > maxExistingRowNum) maxExistingRowNum = rNum;
+        }
+      });
+
+      // Tìm dòng mẫu (template row) để sao chép style cho các dòng vượt quá số dòng có sẵn
+      let styleSourceRow = existingRowsMap.get(maxExistingRowNum) || existingRowsMap.get(state.startRowIndex);
+      const colStyleMap = new Map();
+      let styleRowAttrs = {};
+      if (styleSourceRow) {
+        Array.from(styleSourceRow.attributes).forEach(attr => {
+          if (attr.name !== 'r') styleRowAttrs[attr.name] = attr.value;
+        });
+        Array.from(styleSourceRow.getElementsByTagName('c')).forEach(cEl => {
+          const ref = cEl.getAttribute('r') || '';
+          const colLet = ref.replace(/\d+/g, '');
+          const sAttr = cEl.getAttribute('s');
+          if (colLet && sAttr !== null) {
+            colStyleMap.set(colLet, sAttr);
+          }
+        });
+      }
+
+      // Helper: đặt giá trị cho 1 ô (colNumber, value, isNumber)
+      function setCellValueInRow(rowEl, rowNum, colNum, value, isNumber = false) {
+        const colLet = colNumberToLetter(colNum);
+        const cellRef = `${colLet}${rowNum}`;
+        const cells = Array.from(rowEl.getElementsByTagName('c'));
+        let cellEl = cells.find(c => (c.getAttribute('r') || '').toUpperCase() === cellRef);
+
+        if (!cellEl) {
+          cellEl = sheetDoc.createElementNS(ns, 'c');
+          cellEl.setAttribute('r', cellRef);
+          if (colStyleMap.has(colLet)) {
+            cellEl.setAttribute('s', colStyleMap.get(colLet));
+          }
+          // Chèn đúng thứ tự cột tăng dần trong <row>
+          const insertBeforeEl = cells.find(c => {
+            const cCol = colLetterToNumber((c.getAttribute('r') || '').replace(/\d+/g, ''));
+            return cCol > colNum;
+          });
+          if (insertBeforeEl) {
+            rowEl.insertBefore(cellEl, insertBeforeEl);
+          } else {
+            rowEl.appendChild(cellEl);
+          }
+        }
+
+        // Xóa nội dung cũ (f, v, is)
+        while (cellEl.firstChild) {
+          cellEl.removeChild(cellEl.firstChild);
+        }
+
+        const strVal = value === null || value === undefined ? '' : String(value);
+
+        if (strVal === '') {
+          cellEl.removeAttribute('t');
+          return;
+        }
+
+        if (isNumber && !isNaN(Number(strVal))) {
+          cellEl.removeAttribute('t');
+          const vEl = sheetDoc.createElementNS(ns, 'v');
+          vEl.textContent = String(Number(strVal));
+          cellEl.appendChild(vEl);
+        } else if (sstDoc) {
+          const sIdx = getOrAddSharedString(strVal);
+          cellEl.setAttribute('t', 's');
+          const vEl = sheetDoc.createElementNS(ns, 'v');
+          vEl.textContent = String(sIdx);
+          cellEl.appendChild(vEl);
+        } else {
+          cellEl.setAttribute('t', 'inlineStr');
+          const isEl = sheetDoc.createElementNS(ns, 'is');
+          const tEl = sheetDoc.createElementNS(ns, 't');
+          if (/^\s|\s$/.test(strVal)) tEl.setAttribute('xml:space', 'preserve');
+          tEl.textContent = strVal;
+          isEl.appendChild(tEl);
+          cellEl.appendChild(isEl);
+        }
+      }
+
+      // 4. Ghi toàn bộ danh sách khách hàng vào các dòng từ startRowIndex
+      const enabledFields = STANDARD_FIELDS.filter(f => f.enabled && state.fieldMapping[f.key]);
+      let highestWrittenRow = state.startRowIndex;
+
+      state.guests.forEach((guest, idx) => {
+        const rowNum = state.startRowIndex + idx;
+        if (rowNum > highestWrittenRow) highestWrittenRow = rowNum;
+
+        let rowEl = existingRowsMap.get(rowNum);
+        const isNewRow = !rowEl;
+
+        if (!rowEl) {
+          rowEl = sheetDoc.createElementNS(ns, 'row');
+          rowEl.setAttribute('r', String(rowNum));
+          Object.entries(styleRowAttrs).forEach(([k, v]) => rowEl.setAttribute(k, v));
+
+          // Tạo sẵn các ô có style giống dòng mẫu để giữ đường viền đồng bộ
+          state.templateColumns.forEach(tc => {
+            const colLet = colNumberToLetter(tc.colNumber);
+            const cEl = sheetDoc.createElementNS(ns, 'c');
+            cEl.setAttribute('r', `${colLet}${rowNum}`);
+            if (colStyleMap.has(colLet)) {
+              cEl.setAttribute('s', colStyleMap.get(colLet));
+            }
+            rowEl.appendChild(cEl);
+          });
+
+          // Chèn dòng mới đúng thứ tự r tăng dần
+          const allRows = Array.from(sheetData.getElementsByTagName('row'));
+          const nextRowEl = allRows.find(r => parseInt(r.getAttribute('r'), 10) > rowNum);
+          if (nextRowEl) {
+            sheetData.insertBefore(rowEl, nextRowEl);
+          } else {
+            sheetData.appendChild(rowEl);
+          }
+          existingRowsMap.set(rowNum, rowEl);
+        }
+
+        // Ghi STT nếu file mẫu có cột STT
+        if (state.sttColNumber) {
+          setCellValueInRow(rowEl, rowNum, state.sttColNumber, idx + 1, true);
+        }
+
+        // Chỉ ghi đúng các trường người dùng đã chọn & khớp cột
+        enabledFields.forEach(field => {
+          const colNum = parseInt(state.fieldMapping[field.key], 10);
+          if (!colNum) return;
+          const val = field.key === 'national' ? normalizeNational(guest[field.key]) : (guest[field.key] || '');
+          setCellValueInRow(rowEl, rowNum, colNum, val, false);
+        });
+
+        // Với dòng mới mở rộng, đảm bảo các cột không chỉ định để trống
+        if (isNewRow) {
+          // Đã tạo ô trống có style ở trên
+        }
+      });
+
+      // 4b. Xóa sạch giá trị ở các dòng dữ liệu cũ dư thừa phía dưới (giữ nguyên style/border)
+      const shouldClearTrailing = el.clearTrailingRowsCb ? el.clearTrailingRowsCb.checked : true;
+      if (shouldClearTrailing) {
+        for (const [rNum, rEl] of existingRowsMap.entries()) {
+          if (rNum > highestWrittenRow) {
+            if (state.sttColNumber) {
+              setCellValueInRow(rEl, rNum, state.sttColNumber, '', false);
+            }
+            enabledFields.forEach(field => {
+              const colNum = parseInt(state.fieldMapping[field.key], 10);
+              if (colNum) {
+                setCellValueInRow(rEl, rNum, colNum, '', false);
+              }
+            });
+          }
+        }
+      }
+
+      // 5. Cập nhật thẻ <dimension> nếu số dòng mở rộng vượt quá phạm vi cũ
+      const dimEl = sheetDoc.getElementsByTagName('dimension')[0];
+      if (dimEl) {
+        const oldRef = dimEl.getAttribute('ref') || '';
+        const match = oldRef.match(/^([A-Z]+\d+):([A-Z]+)(\d+)$/i);
+        if (match) {
+          const oldEndRow = parseInt(match[3], 10);
+          if (highestWrittenRow > oldEndRow) {
+            dimEl.setAttribute('ref', `${match[1]}:${match[2]}${highestWrittenRow}`);
+          }
+        }
+      }
+
+      // 6. Ghi lại sheet XML & sharedStrings.xml vào gói ZIP
+      zip.file(targetPath, serializer.serializeToString(sheetDoc));
+
+      if (sstDoc && sstRoot) {
+        sstRoot.setAttribute('uniqueCount', String(sstList.length));
+        const curCount = parseInt(sstRoot.getAttribute('count') || '0', 10);
+        sstRoot.setAttribute('count', String(Math.max(curCount, sstList.length)));
+        zip.file('xl/sharedStrings.xml', serializer.serializeToString(sstDoc));
+      }
+
+      // Loại bỏ calcChain.xml nếu có để tránh Excel báo lỗi bộ nhớ đệm công thức
+      if (zip.file('xl/calcChain.xml')) {
+        zip.remove('xl/calcChain.xml');
+      }
+
+      return await zip.generateAsync({
+        type: 'blob',
+        mimeType: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+        compression: 'DEFLATE',
+      });
+    }
+
+    /**
+     * Tạo file Excel mới sạch đẹp bằng ExcelJS khi người dùng không nạp file mẫu
+     */
+    async function exportFreshExcelWithExcelJS() {
+      const wb = new ExcelJS.Workbook();
+      const ws = wb.addWorksheet('Guest List');
+
+      const activeFields = STANDARD_FIELDS.filter(f => f.enabled);
+      const headers = ['STT', ...activeFields.map(f => f.label)];
+      const headerRow = ws.addRow(headers);
+
+      headerRow.font = { name: 'Inter', bold: true, size: 11, color: { argb: 'FFFFFFFF' } };
+      headerRow.fill = { type: 'pattern', pattern: 'solid', fgColor: { argb: 'FF1E293B' } };
+      headerRow.alignment = { vertical: 'middle', horizontal: 'center' };
+      headerRow.height = 26;
+
+      state.guests.forEach((guest, idx) => {
+        const vals = [
+          idx + 1,
+          ...activeFields.map(f => f.key === 'national' ? normalizeNational(guest[f.key]) : (guest[f.key] || ''))
+        ];
+        const row = ws.addRow(vals);
+        row.font = { name: 'Inter', size: 10 };
+        row.alignment = { vertical: 'middle' };
+        row.getCell(1).alignment = { vertical: 'middle', horizontal: 'center' };
+      });
+
+      ws.columns.forEach((col, i) => {
+        col.width = i === 0 ? 8 : (i === 1 ? 30 : 18);
+      });
+
+      const buffer = await wb.xlsx.writeBuffer();
+      return new Blob([buffer], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
+    }
+
+    // =========================================================================
+    // UTILITY HELPERS (DROPZONE, BASE64, COLUMN CONVERTERS, TOAST, MODAL)
+    // =========================================================================
+    function setupDropzone(zoneEl, onFilesDropped) {
+      ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(ev => {
+        zoneEl.addEventListener(ev, (e) => {
+          e.preventDefault();
+          e.stopPropagation();
+        });
+      });
+
+      ['dragenter', 'dragover'].forEach(ev => {
+        zoneEl.addEventListener(ev, () => {
+          zoneEl.classList.add('ring-2', 'ring-indigo-500', 'bg-indigo-50/50', 'dark:bg-indigo-950/30');
+        });
+      });
+
+      ['dragleave', 'drop'].forEach(ev => {
+        zoneEl.addEventListener(ev, () => {
+          zoneEl.classList.remove('ring-2', 'ring-indigo-500', 'bg-indigo-50/50', 'dark:bg-indigo-950/30');
+        });
+      });
+
+      zoneEl.addEventListener('drop', (e) => {
+        if (e.dataTransfer?.files && e.dataTransfer.files.length > 0) {
+          onFilesDropped(e.dataTransfer.files);
+        }
+      });
+    }
+
+    /**
+     * Nén & thu nhỏ ảnh về cạnh dài tối đa maxDim (1600px, JPEG 0.82) để tăng tốc upload & giảm vision token
+     */
+    function compressImageToBase64(fileOrBlob, maxDim = 1600, quality = 0.82) {
+      return new Promise((resolve, reject) => {
+        const img = new Image();
+        const url = URL.createObjectURL(fileOrBlob);
+        img.onload = () => {
+          URL.revokeObjectURL(url);
+          try {
+            let { width, height } = img;
+            if (width > maxDim || height > maxDim) {
+              const ratio = Math.min(maxDim / width, maxDim / height);
+              width = Math.round(width * ratio);
+              height = Math.round(height * ratio);
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#FFFFFF';
+            ctx.fillRect(0, 0, width, height);
+            ctx.drawImage(img, 0, 0, width, height);
+            const dataUrl = canvas.toDataURL('image/jpeg', quality);
+            const commaIdx = dataUrl.indexOf(',');
+            resolve({
+              base64: commaIdx >= 0 ? dataUrl.slice(commaIdx + 1) : dataUrl,
+              mimeType: 'image/jpeg',
+            });
+          } catch (err) {
+            fileToBase64(fileOrBlob)
+              .then(base64 => resolve({ base64, mimeType: fileOrBlob.type || 'image/jpeg' }))
+              .catch(reject);
+          }
+        };
+        img.onerror = () => {
+          URL.revokeObjectURL(url);
+          fileToBase64(fileOrBlob)
+            .then(base64 => resolve({ base64, mimeType: fileOrBlob.type || 'image/jpeg' }))
+            .catch(reject);
+        };
+        img.src = url;
+      });
+    }
+
+    function fileToBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const res = String(reader.result || '');
+          const commaIdx = res.indexOf(',');
+          resolve(commaIdx >= 0 ? res.slice(commaIdx + 1) : res);
+        };
+        reader.onerror = () => reject(new Error('Lỗi đọc tệp sang Base64'));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function colNumberToLetter(num) {
+      let letter = '';
+      let n = num;
+      while (n > 0) {
+        const rem = (n - 1) % 26;
+        letter = String.fromCharCode(65 + rem) + letter;
+        n = Math.floor((n - 1) / 26);
+      }
+      return letter;
+    }
+
+    function colLetterToNumber(letters) {
+      let num = 0;
+      const upper = String(letters || '').toUpperCase();
+      for (let i = 0; i < upper.length; i++) {
+        num = num * 26 + (upper.charCodeAt(i) - 64);
+      }
+      return num;
+    }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function showToast(message, type = 'info') {
+      const styles = {
+        success: 'bg-emerald-600 text-white border-emerald-500',
+        error:   'bg-rose-600 text-white border-rose-500',
+        warning: 'bg-amber-500 text-white border-amber-400',
+        info:    'bg-slate-800 dark:bg-slate-700 text-white border-slate-700 dark:border-slate-600',
+      };
+      const icons = {
+        success: 'check-circle-2',
+        error:   'x-circle',
+        warning: 'alert-triangle',
+        info:    'info',
+      };
+
+      const toast = document.createElement('div');
+      toast.className = `pointer-events-auto flex items-start gap-2.5 px-4 py-3 rounded-xl border shadow-lg text-xs sm:text-sm font-medium transition-all duration-300 opacity-0 translate-y-2 ${styles[type] || styles.info}`;
+      toast.innerHTML = `<i data-lucide="${icons[type] || 'info'}" class="w-4 h-4 shrink-0 mt-0.5"></i><span class="flex-1 leading-snug">${escapeHtml(message)}</span>`;
+
+      el.toastContainer.appendChild(toast);
+      if (window.lucide) lucide.createIcons({ nodes: [toast] });
+
+      requestAnimationFrame(() => {
+        toast.classList.remove('opacity-0', 'translate-y-2');
+      });
+
+      setTimeout(() => {
+        toast.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => toast.remove(), 300);
+      }, 4500);
+    }
+
+    let modalConfirmCallback = null;
+    function showConfirmModal(title, message, onConfirm) {
+      el.modalTitle.textContent = title;
+      el.modalMessage.textContent = message;
+      modalConfirmCallback = onConfirm;
+      el.confirmModal.classList.remove('hidden');
+      el.confirmModal.classList.add('flex');
+    }
+
+    function hideConfirmModal() {
+      el.confirmModal.classList.add('hidden');
+      el.confirmModal.classList.remove('flex');
+      modalConfirmCallback = null;
+    }
+
+    el.modalCancel.addEventListener('click', hideConfirmModal);
+    el.modalConfirm.addEventListener('click', () => {
+      const cb = modalConfirmCallback;
+      hideConfirmModal();
+      if (typeof cb === 'function') cb();
+    });
+
+    // Khởi chạy ứng dụng khi trang tải xong
+    window.addEventListener('DOMContentLoaded', init);
+  </script>
+</body>
+</html>
